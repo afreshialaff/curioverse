@@ -19,10 +19,10 @@
     "notes": "Pemilik minta jadwal posting 20.00 WIB 2026-11-29 (chat). Caption tanpa keterangan AI dan tanpa pertanyaan penutup. | disetujui otomatis 20.00 WIB sesuai jadwal pemilik."
   },
   "post": {
-    "status": "queued",
-    "at": null,
-    "media_id": null,
-    "permalink": null,
+    "status": "posted",
+    "at": "2026-11-29T13:36:05.707Z",
+    "media_id": "18129132874909682",
+    "permalink": "https://www.instagram.com/reel/DgU8rDfBdUT/",
     "error": null
   }
 }
