@@ -19,10 +19,10 @@
     "notes": "Pemilik minta jadwal posting 20.00 WIB 2026-11-30 (chat) di IG, YouTube, Threads, Facebook. Caption tanpa pertanyaan penutup. | disetujui otomatis 20.00 WIB sesuai jadwal pemilik."
   },
   "post": {
-    "status": "queued",
-    "at": null,
-    "media_id": null,
-    "permalink": null,
+    "status": "posted",
+    "at": "2026-12-01T00:30:06.314Z",
+    "media_id": "18141502690729152",
+    "permalink": "https://www.instagram.com/reel/DgYsbKaA1ly/",
     "error": null
   }
 }
