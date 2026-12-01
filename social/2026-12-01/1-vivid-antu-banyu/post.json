@@ -19,7 +19,7 @@
     "notes": "Pemilik minta jadwal posting 20.00 WIB 2026-12-01 (chat) di IG, YouTube, Threads, Facebook. Caption tanpa label buatan dan tanpa pertanyaan penutup."
   },
   "post": {
-    "status": "queued",
+    "status": "skipped",
     "at": null,
     "media_id": null,
     "permalink": null,
