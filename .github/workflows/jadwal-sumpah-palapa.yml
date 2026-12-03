@@ -1,0 +1,53 @@
+name: Jadwal sekali jalan - Sumpah Palapa (3 short) 20.00 WIB
+# Satu kali, 2026-12-11: tunggu sampai 20.00 WIB, setujui review, lalu picu posting Instagram + Threads + Facebook (3 short).
+# Cron GitHub bisa telat, jadi ada dua pemicu (19.25 dan 19.45 WIB); yang kedua berhenti kalau sudah dijalankan.
+on:
+  schedule:
+    - cron: "25 12 11 12 *"   # 19.25 WIB
+    - cron: "45 12 11 12 *"   # 19.45 WIB
+    - cron: "15 13 11 12 *"   # cadangan 20.15 WIB
+    - cron: "0 14 11 12 *"    # cadangan 21.00 WIB
+  workflow_dispatch:
+permissions:
+  contents: write
+  actions: write
+concurrency: { group: jadwal-sumpah-palapa, cancel-in-progress: false }
+jobs:
+  jadwal:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    env:
+      GH_TOKEN: ${{ github.token }}
+      DAY: social/2026-12-11
+    steps:
+      - uses: actions/checkout@v4
+      - name: Tunggu 20.00 WIB lalu picu posting
+        run: |
+          [ -f "$DAY/.dijadwalkan" ] && { echo "sudah dijalankan, berhenti"; exit 0; }
+          target=$(date -d "2026-12-11 20:00:00 +0700" +%s)
+          now=$(date +%s)
+          [ $((target-now)) -gt 3000 ] && { echo "terlalu awal (>50 menit sebelum 20.00 WIB 2026-12-11), berhenti"; exit 0; }
+          [ "$now" -lt "$target" ] && { echo "tunggu $((target-now)) detik"; sleep $((target-now)); }
+          git pull --rebase -q origin main
+          DIRS="$DAY/1-vivid-sumpah-palapa $DAY/2-vivid-gajah-mada-prajurit $DAY/3-vivid-perang-bubat"
+          for D in $DIRS; do test -f "$D/reel.mp4" || { echo "reel.mp4 belum ada di $D, batal"; exit 1; }; done
+          export DIRS
+          python3 - <<'PY'
+          import json,os
+          for d in os.environ["DIRS"].split():
+              f=d+"/post.json"
+              p=json.load(open(f)); p["review"]["status"]="lolos"
+              if p.get("post",{}).get("status")=="skipped": p["post"]["status"]="queued"
+              p["review"]["notes"]+=" | disetujui otomatis 20.00 WIB sesuai jadwal pemilik."
+              json.dump(p,open(f,"w"),ensure_ascii=False,indent=2)
+          PY
+          date -u +%FT%TZ > "$DAY/.dijadwalkan"
+          git config user.name "curioverse-bot"; git config user.email "curioverse-bot@users.noreply.github.com"
+          git add "$DAY" && git commit -m "social: setujui 3 short Sumpah Palapa untuk posting 20.00 WIB"
+          git pull --rebase origin main && git push origin HEAD:main
+          gh workflow run instagram-post.yml -f date=2026-12-11
+          for D in $DIRS; do
+            gh workflow run threads-post.yml -f file="$D/threads.json"
+            gh workflow run facebook-post.yml -f file="$D/facebook.json"
+            sleep 20
+          done
