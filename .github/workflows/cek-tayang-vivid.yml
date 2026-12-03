@@ -26,6 +26,7 @@ name: Cek tayang Vivid (IG + Threads)
 #   Babi Ngepet:            tayang 20.00 WIB 2026-12-10 -> cek 20.25 dan 20.55 WIB
 #   Sumpah Palapa LONG + 3 short: tayang 20.00 WIB 2026-12-11 -> cek 20.25 dan 20.55 WIB
 #   Prabu Dewatacengkar:    tayang 20.00 WIB 2026-12-12 -> cek 20.25 dan 20.55 WIB
+#   Lutung Kasarung:        tayang 20.00 WIB 2026-12-14 -> cek 20.25 dan 20.55 WIB
 on:
   schedule:
     - cron: "15 15 11 11 *"
@@ -89,6 +90,8 @@ on:
     - cron: "55 13 11 12 *"   # cek ulang 20.55 WIB
     - cron: "25 13 12 12 *"   # cek 20.25 WIB Prabu Dewatacengkar
     - cron: "55 13 12 12 *"   # cek ulang 20.55 WIB
+    - cron: "25 13 14 12 *"   # cek 20.25 WIB Lutung Kasarung
+    - cron: "55 13 14 12 *"   # cek ulang 20.55 WIB
   workflow_dispatch:
 permissions:
   contents: read
@@ -164,3 +167,4 @@ jobs:
           cek 2026-12-10 20:00 social/2026-12-10/1-vivid-babi-ngepet jadwal-babi-ngepet.yml
           cek 2026-12-11 20:00 social/2026-12-11/1-vivid-sumpah-palapa jadwal-sumpah-palapa.yml
           cek 2026-12-12 20:00 social/2026-12-12/1-vivid-dewatacengkar jadwal-dewatacengkar.yml
+          cek 2026-12-14 20:00 social/2026-12-14/1-vivid-lutung-kasarung jadwal-lutung-kasarung.yml
