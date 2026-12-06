@@ -1,0 +1,146 @@
+{
+  "cat": "finance",
+  "date": "2026-12-06",
+  "dek": "Uang rupiah tidak lagi ditopang emas sejak lama. Nilainya berdiri di atas kepercayaan, aturan negara, dan kerja bank sentral. Ini penjelasan kenapa kertas dan saldo digital bisa berharga — dan kapan ia bisa runtuh.",
+  "hook": "Selembar Rp100.000 di dompetmu, nilai kertasnya tidak sampai seribu perak. Lalu kenapa semua orang mau menukar beras dan bensin dengan kertas itu?",
+  "id": "uang-kertas-kenapa-berharga",
+  "image": {
+    "alt": "Uang kertas 100 triliun dolar Zimbabwe emisi 2009 dengan gambar batu penyeimbang Domboremari",
+    "caption": "Uang kertas 100 triliun dolar Zimbabwe, pecahan terbesar yang pernah diterbitkan resmi. Saat terbit, nilainya tidak cukup untuk membayar ongkos bus.",
+    "credit": "Reserve Bank of Zimbabwe",
+    "license": "Public domain",
+    "page": "https://commons.wikimedia.org/wiki/File:Zimbabwe_$100_trillion_2009_Obverse.jpg",
+    "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3e/Zimbabwe_%24100_trillion_2009_Obverse.jpg/1280px-Zimbabwe_%24100_trillion_2009_Obverse.jpg"
+  },
+  "path": "",
+  "sections": [
+    {
+      "h": "Kertas Rp100.000 yang nilainya bukan dari kertas",
+      "p": [
+        "Coba periksa dompetmu. Selembar uang Rp100.000 di dalamnya terbuat dari kertas khusus, tinta, dan fitur keamanan, tapi biaya membuat satu lembar itu jauh di bawah nilai yang tercetak di atasnya. Saldo di aplikasi bank atau *e-wallet* bahkan lebih ekstrem lagi: tidak ada kertasnya sama sekali, cuma catatan angka di server.",
+        "Anehnya, kertas itu bisa ditukar dengan beras, bensin, dan pulsa. Semua penjual mau menerimanya. Kenapa bisa begitu? Jawabannya adalah konsep *fiat money*, atau uang fiat: uang yang berharga karena ditetapkan oleh negara dan diterima oleh semua orang, bukan karena bahan pembuatnya. Kata *fiat* berasal dari bahasa Latin yang artinya kurang lebih \"biarlah terjadi\" — sebuah ketetapan.",
+        "==Uang modern berharga bukan karena bahannya, melainkan karena miliaran orang sepakat memperlakukannya sebagai sesuatu yang berharga.== Kedengarannya seperti sulap massal. Tapi kesepakatan ini punya sejarah panjang dan penopang yang nyata, dan artikel ini membedahnya satu per satu."
+      ]
+    },
+    {
+      "h": "Zaman dulu: uang harus terbuat dari barang berharga",
+      "img": {
+        "alt": "Sisi belakang koin emas American Gold Eagle keluaran United States Mint",
+        "caption": "Koin emas American Gold Eagle. Di era uang komoditas, nilai koin menempel pada logamnya: dilebur pun emasnya tetap berharga.",
+        "credit": "United States Mint",
+        "license": "Public domain",
+        "page": "https://commons.wikimedia.org/wiki/File:2006_AEGold_Proof_Rev.png",
+        "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ef/2006_AEGold_Proof_Rev.png/1280px-2006_AEGold_Proof_Rev.png"
+      },
+      "p": [
+        "Selama ribuan tahun, uang adalah barang itu sendiri. Koin emas dan perak dipakai karena nilainya menempel pada bahannya: leburkan koinnya, emasnya tetap bisa dijual. Para ekonom menyebutnya *commodity money*, uang komoditas — uang yang nilainya berasal dari barang yang menjadi bahan bakunya.",
+        "Kelebihan sistem ini jelas: nilainya tidak tergantung pada janji siapa pun. Kelemahannya juga jelas. Emas itu berat dan merepotkan untuk dibawa dalam jumlah besar, sulit dipecah untuk transaksi kecil, dan jumlahnya terbatas pada hasil tambang. Ekonomi yang tumbuh besar butuh alat tukar yang jauh lebih praktis.",
+        "Sebelum koin pun, manusia sudah mencoba cara yang lebih kuno: barter, menukar barang dengan barang secara langsung. Masalahnya, barter hanya berhasil kalau dua orang kebetulan saling membutuhkan barang milik pihak lain pada saat yang sama. Peternak yang butuh sepatu harus menemukan tukang sepatu yang sedang butuh daging, dalam jumlah yang pas pula. Uang komoditas menyelesaikan kebuntuan itu karena semua orang mau menerima emas. Tetapi masalah berat, sulit dipecah, dan pasokan yang terbatas tadi tetap menunggu di ujung jalan."
+      ]
+    },
+    {
+      "h": "Jembatan tengah: kertas yang mewakili emas",
+      "p": [
+        "Uang kertas pertama kali dipakai secara luas di Tiongkok pada abad ke-11, era Dinasti Song. Pedagang di sana lelah membawa koin besi yang beratnya minta ampun, jadi mereka menitipkan koinnya dan menerima kertas tanda terima sebagai gantinya. Kertas itu beredar dari tangan ke tangan sebagai alat pembayaran, sampai akhirnya negara mengambil alih penerbitannya. Pola serupa muncul berabad-abad kemudian di Eropa, ketika penyimpan emas menerbitkan kertas tanda terima atas emas yang dititipkan pelanggan mereka.",
+        "Pola inilah yang oleh para ekonom disebut *representative money*, uang perwakilan: uang kertas yang berfungsi sebagai surat janji. Bawa kertas ini ke penerbitnya, dan kamu bisa menukarnya dengan emas dalam jumlah yang tetap. Kertasnya ringan dibawa ke mana-mana, sementara emasnya diam aman di brankas.",
+        "Sistem ini kemudian diatur secara global lewat kesepakatan Bretton Woods pada 1944. Menurut catatan Federal Reserve History, dolar Amerika dipatok pada harga 35 dolar per ons emas dan pemerintah asing bisa menukar dolar mereka menjadi emas, sementara mata uang negara lain dipatok nilainya terhadap dolar. Artinya, hampir semua uang kertas di dunia saat itu secara tidak langsung menempel pada emas."
+      ]
+    },
+    {
+      "h": "15 Agustus 1971: malam ketika dolar lepas dari emas",
+      "p": [
+        "Menjelang akhir 1960-an, fondasi sistem itu retak. Amerika Serikat membelanjakan uang dalam jumlah sangat besar, termasuk untuk membiayai Perang Vietnam, sementara cadangan emasnya menyusut. Dolar yang beredar di luar negeri jauh lebih banyak daripada emas yang tersedia untuk menebusnya, dan pemerintah asing mulai menukarkan dolar mereka menjadi emas.",
+        "Pada 15 Agustus 1971, Presiden Richard Nixon mengumumkan penutupan \"jendela emas\": dolar tidak lagi bisa ditukar dengan emas. Langkah ini diumumkan sebagai kebijakan sementara, tapi jendela itu tidak pernah dibuka lagi. Federal Reserve History mencatat sistem moneter internasional berubah menjadi sistem fiat setelahnya, dan pada 1973 nilai tukar mengambang menggantikan sistem Bretton Woods. Peristiwa ini dikenal sebagai *Nixon shock*, guncangan Nixon.",
+        "Sejak saat itu, rupiah, dolar, euro, dan yen semuanya adalah uang fiat murni. Tidak ada brankas emas yang bisa kamu datangi untuk menukar uang kertasmu. Lalu pertanyaan di awal artikel ini kembali, lebih tajam dari sebelumnya: kalau bukan emas, apa yang menopang nilainya?"
+      ]
+    },
+    {
+      "h": "Kalau bukan emas, apa yang menopang rupiah?",
+      "img": {
+        "alt": "Dua pecahan uang kertas rupiah terbesar, Rp100.000 dan Rp50.000, sisi depan dan belakang",
+        "caption": "Uang kertas Rp100.000 dan Rp50.000. Desainnya diterbitkan negara, dan undang-undang mewajibkan rupiah diterima sebagai alat pembayaran di seluruh Indonesia.",
+        "credit": "Evanc0912 / Government of Indonesia",
+        "license": "CC0 1.0",
+        "page": "https://commons.wikimedia.org/wiki/File:Indonesian_Rupiah_-_100_50.JPG",
+        "src": "https://upload.wikimedia.org/wikipedia/commons/5/56/Indonesian_Rupiah_-_100_50.JPG"
+      },
+      "p": [
+        "Jawabannya bukan satu hal, melainkan empat penopang yang bekerja bersamaan. Pertama, aturan hukum. Rupiah adalah *legal tender*, alat pembayaran yang sah menurut undang-undang. Kajian Bank Indonesia bersama Fakultas Hukum UGM menjelaskan bahwa transaksi di wilayah Indonesia wajib menggunakan rupiah, dan setiap orang dilarang menolak rupiah yang diserahkan sebagai pembayaran. Negara pada dasarnya memaksa semua orang memakai satu \"bahasa uang\" yang sama.",
+        "Kedua, pajak. Semua pajak dan kewajiban kepada negara dibayar dalam rupiah. Artinya, setiap warga dan perusahaan pasti membutuhkan rupiah, apa pun pendapat pribadi mereka tentang uang kertas. Permintaan dasar terhadap rupiah dengan sendirinya tidak pernah hilang. Analoginya seperti koin di arena permainan: koin itu berharga di dalam arena karena semua mesin hanya menerima koin tersebut, dan pengelola mewajibkannya. Keluar dari arena, koinnya memang cuma kepingan logam.",
+        "Ketiga, ada penjaga jumlah. Bank Indonesia mengatur berapa banyak uang yang beredar dan menjaga inflasi tetap terkendali, karena uang yang beredar terlalu banyak akan mendorong harga-harga naik dan menggerus nilai tiap lembarnya. Keempat, kebiasaan bersama yang menular: kamu mau menerima rupiah karena yakin warung, SPBU, dan pemilik kos juga akan menerimanya besok. Kepercayaan itu menguatkan dirinya sendiri, seperti bola salju."
+      ]
+    },
+    {
+      "h": "Ketika kepercayaan runtuh: Weimar dan Zimbabwe",
+      "img": {
+        "alt": "Uang kertas Jerman pecahan satu miliar mark tahun 1923 dengan cap tambahan di atas pecahan lama",
+        "caption": "Uang kertas satu miliar mark Jerman, 1923. Pecahan sebesar ini dicetak karena nilai mark jatuh lebih cepat daripada kemampuan mesin cetak mengejarnya.",
+        "credit": "Deutsche Reichsbank",
+        "license": "Public domain",
+        "page": "https://commons.wikimedia.org/wiki/File:1_Milliarde_Mark_1923.jpg",
+        "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/37/1_Milliarde_Mark_1923.jpg/1280px-1_Milliarde_Mark_1923.jpg"
+      },
+      "p": [
+        "Penopang keempat tadi — kepercayaan — ternyata yang paling menentukan, dan sejarah punya dua bukti ekstrem. Di Jerman era Republik Weimar, pemerintah mencetak uang kertas dalam jumlah raksasa untuk membayar utang dan beban reparasi perang. Pada November 1923, satu dolar Amerika setara dengan 4,2 triliun mark. Sepotong roti yang pada akhir 1922 berharga 160 mark, setahun kemudian berharga 200 miliar mark.",
+        "Delapan puluh lima tahun kemudian, Zimbabwe mengulang pola yang sama. Pemerintah menutup defisit anggaran dengan mencetak uang. Ekonom Steve Hanke memperkirakan inflasi pada November 2008 mencapai 79,6 miliar persen dalam satu bulan, dengan harga-harga berlipat dua kira-kira setiap 24 jam. Bank sentral Zimbabwe menerbitkan pecahan 100 triliun dolar, dan lembaran itu tidak cukup untuk membayar ongkos bus. Pada 2009, warga Zimbabwe meninggalkan mata uangnya sendiri dan beralih memakai dolar Amerika.",
+        "Perhatikan polanya: kertasnya sama, mesin cetaknya sama, gambar di uangnya juga sama. Yang hilang hanya satu hal, yaitu kesediaan orang untuk percaya. ==Begitu kepercayaan runtuh, uang fiat kembali menjadi sifat aslinya: kertas biasa.=="
+      ]
+    },
+    {
+      "h": "Uang digital mengubah bentuk, bukan prinsip",
+      "p": [
+        "Hari ini, sebagian besar uang tidak pernah menjadi kertas sama sekali. Gaji masuk sebagai angka di rekening, belanja dibayar dengan memindai kode QR, dan tabungan hanyalah baris data di sistem bank. Sekilas ini terasa seperti jenis uang yang sama sekali baru.",
+        "Padahal prinsipnya tidak berubah. Bank Indonesia sendiri sedang menyiapkan rupiah digital lewat Proyek Garuda, dan dalam dokumennya BI menyebut uang bank sentral sebagai *trusted money*, uang tepercaya, yang menjadi fondasi sistem pembayaran. Bentuk uang berevolusi dari logam, ke kertas, lalu ke data. Penopangnya tetap sama sejak 1971: penerbit yang dipercaya, aturan yang memaksa penerimaannya, dan jumlah yang dijaga tetap langka secara terkendali.",
+        "Ada satu detail yang sering luput: saldo di rekening dan e-wallet pada dasarnya adalah janji bank untuk membayar rupiah kepadamu kapan pun kamu memintanya. Selama banknya sehat dan sistem pembayarannya dipercaya, janji digital itu diperlakukan persis seperti uang tunai. Jadi digitalisasi tidak menciptakan jenis kepercayaan baru; ia hanya memindahkan kepercayaan lama — dari lembaran kertas ke catatan elektronik yang dijaga bank dan bank sentral."
+      ]
+    },
+    {
+      "h": "Nilai uang itu nyata justru karena kita sepakat ia nyata",
+      "kind": "interpretasi",
+      "p": [
+        "Kesepakatan kolektif sering terdengar seperti kelemahan, padahal ia adalah fondasi banyak hal yang sangat nyata. Bahasa bekerja dengan cara yang sama: kata \"meja\" hanyalah bunyi yang kita sepakati artinya, tapi kesepakatan itu membuat komunikasi benar-benar berfungsi. Uang adalah teknologi sosial yang serupa — alat agar orang-orang asing yang tidak saling kenal bisa saling percaya dalam hitungan detik.",
+        "Bedanya, kesepakatan soal uang tidak dibiarkan mengambang. Ia dirawat oleh institusi: bank sentral yang menjaga jumlahnya, hukum yang mewajibkan penerimaannya, dan pajak yang membuat semua orang membutuhkannya. Ujian hariannya adalah inflasi. Selama inflasi terkendali, kesepakatan itu terasa seperti hukum alam. Weimar dan Zimbabwe menunjukkan sisi sebaliknya: kesepakatan yang sama bisa dibatalkan secara massal, dan pembatalannya hanya butuh waktu beberapa bulan."
+      ]
+    },
+    {
+      "h": "Menurut kami: yang kamu pegang itu kepercayaan, bukan kertas",
+      "kind": "opini",
+      "p": [
+        "Memahami uang fiat membuat dua hal terasa lebih masuk akal. Pertama, wajar jika nilai uang perlahan tergerus oleh inflasi: itu adalah biaya bawaan dari sistem yang pasokannya memang bisa ditambah. Kedua, menyimpan seluruh kekayaan dalam satu mata uang berarti menaruh kepercayaan penuh pada satu penerbit. Menyebar simpanan ke aset riil atau mata uang lain, pada dasarnya, adalah menyebar kepercayaan itu.",
+        "Jadi lain kali kamu memegang selembar Rp100.000, ingatlah bahwa yang berharga bukan kertasnya. Yang berharga adalah janji bersama yang tercetak di atasnya — dan janji itu hanya sekuat institusi yang menjaganya."
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "t": "Federal Reserve History: Nixon Ends Convertibility of U.S. Dollars to Gold and Announces Wage/Price Controls",
+      "u": "https://www.federalreservehistory.org/essays/gold-convertibility-ends"
+    },
+    {
+      "t": "Bank Indonesia: Pengaturan Mata Uang Republik Indonesia (Kajian Bank Indonesia dan Fakultas Hukum UGM)",
+      "u": "https://www.bi.go.id/id/publikasi/kajian/Documents/f738eff00ce24f599c341103fafcb7f6pengaturan.pdf"
+    },
+    {
+      "t": "Bank Indonesia: Proyek Garuda, Menavigasi Arsitektur Rupiah Digital (Laporan Perekonomian Indonesia 2022, Bab VII)",
+      "u": "https://www.bi.go.id/id/publikasi/laporan/Documents/8_LPI2022_BAB7.pdf"
+    },
+    {
+      "t": "Cato Institute: Dollarized Victoria Falls Rises Above Zimbabwe's Economic Mess",
+      "u": "https://www.cato.org/node/91129/embed"
+    },
+    {
+      "t": "Wikipedia: Hyperinflation in Zimbabwe",
+      "u": "https://en.wikipedia.org/wiki/Hyperinflation_in_Zimbabwe"
+    },
+    {
+      "t": "Wikipedia: Hyperinflation in the Weimar Republic",
+      "u": "https://en.wikipedia.org/wiki/Hyperinflation_in_the_Weimar_Republic"
+    },
+    {
+      "t": "Wikipedia: Nixon shock",
+      "u": "https://en.wikipedia.org/wiki/Nixon_shock"
+    }
+  ],
+  "tags": "uang fiat rupiah emas nixon bank sentral hiperinflasi",
+  "title": "Kenapa selembar kertas bisa berharga? Kisah uang fiat dan kesepakatan terbesar manusia"
+}

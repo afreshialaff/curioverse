@@ -1,0 +1,140 @@
+{
+  "id": "jakarta-tenggelam-penurunan-tanah",
+  "cat": "lingkungan",
+  "date": "2026-12-06",
+  "title": "Jakarta tenggelam bukan karena lautnya naik, tapi karena tanahnya yang turun",
+  "dek": "Di titik terburuk Jakarta Utara, tanah turun belasan sentimeter per tahun, jauh lebih cepat daripada kenaikan muka laut global. Penyebab utamanya bukan laut yang naik, melainkan air tanah yang disedot berlebihan dari bawah kota.",
+  "tags": "jakarta penurunan-tanah land-subsidence air-tanah jakarta-utara banjir-rob tanggul-laut brin",
+  "hook": "Sebagian tanah Jakarta Utara sudah turun sekitar 4 meter dalam empat dekade. Kini kurang lebih 40 persen wilayahnya berada di bawah permukaan laut.",
+  "path": "",
+  "image": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/f/fa/Banjir_Jakarta_2013.jpeg",
+    "alt": "Jalan raya di kawasan Rasuna Said, Jakarta Selatan, terendam banjir dengan kendaraan menerobos genangan pada Januari 2013",
+    "caption": "Banjir menggenangi Jalan HR Rasuna Said, Jakarta Selatan, Januari 2013. Di kota yang tanahnya terus turun, genangan seperti ini makin sulit surut ke laut.",
+    "credit": "Thedonz",
+    "license": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Banjir_Jakarta_2013.jpeg"
+  },
+  "sections": [
+    {
+      "h": "Kota besar yang sedang turun, sentimeter demi sentimeter",
+      "p": [
+        "Jakarta sering disebut kota yang tenggelam, dan sebutan itu bukan kiasan. Tim geodetik Institut Teknologi Bandung (ITB) yang memantau penurunan tanah Jakarta selama puluhan tahun menemukan laju penurunan umumnya berkisar 1 sampai 15 cm per tahun, dan di titik-titik terburuk pernah mencapai 20 sampai 28 cm per tahun.",
+        "Badan Riset dan Inovasi Nasional (BRIN) memberi gambaran rata-rata yang lebih moderat: sekitar 3,5 cm per tahun untuk Jakarta Utara, dengan catatan sebagian kawasan utara sudah turun kumulatif sampai sekitar 4 meter dalam empat dekade. Akibatnya, kurang lebih 40 persen wilayah Jakarta Utara kini berada di bawah permukaan laut.",
+        "Angka-angka itu bukan tebakan. Peneliti mengukurnya dengan survei GPS geodetik yang presisi, sumur pantau, dan citra radar satelit yang dibandingkan dari tahun ke tahun. Semua metode menunjukkan pola yang sama: Jakarta Utara turun paling cepat, Jakarta Selatan paling lambat. Pola ini adalah petunjuk pertama untuk mencari penyebabnya."
+      ]
+    },
+    {
+      "h": "Biang utamanya: air tanah yang disedot dari bawah kota",
+      "img": {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/8/81/Gwsanjoaquin.jpg",
+        "alt": "Peneliti USGS Joseph Poland berdiri di samping tiang bertanda ketinggian permukaan tanah tahun 1925, 1955, dan 1977 di Lembah San Joaquin, California",
+        "caption": "Foto klasik USGS di Lembah San Joaquin, California: tanda di tiang menunjukkan permukaan tanah pada 1925, 1955, dan 1977. Tanah di sana turun hampir 9 meter akibat pemompaan air tanah, mekanisme yang sama dengan yang terjadi di Jakarta.",
+        "credit": "US Geological Survey (fotografer tidak dikreditkan)",
+        "license": "Public domain",
+        "page": "https://commons.wikimedia.org/wiki/File:Gwsanjoaquin.jpg"
+      },
+      "p": [
+        "Penyebab yang paling disepakati peneliti adalah penyedotan air tanah. Jakarta dihuni lebih dari 10 juta orang, dan jaringan air pipa belum menjangkau semua wilayah. LPEM Fakultas Ekonomi dan Bisnis Universitas Indonesia mencatat cakupan layanan air pipa Jakarta baru sekitar 65 persen. Selebihnya, rumah tangga, apartemen, hotel, mal, dan pabrik mengambil air dari sumur bor, banyak di antaranya sumur dalam.",
+        "Jumlah sumur terdaftar memberi gambaran skalanya. Catatan yang dirangkum berbagai kajian menunjukkan sumur air tanah terdaftar di Jakarta melonjak dari ratusan pada akhir 1960-an menjadi 3.626 sumur pada 1998, sekitar sepuluh kali lipat dalam tiga dekade. Angka itu pun belum menghitung sumur tidak terdaftar, yang jumlahnya diduga jauh lebih banyak.",
+        "Di bawah Jakarta terdapat *aquifer*, lapisan tanah dan batuan berpori yang menyimpan air tanah seperti spons raksasa. Selama air yang dipompa seimbang dengan air hujan yang meresap, spons itu tetap mengembang. Masalahnya, yang disedot jauh lebih banyak daripada yang kembali. Saat air di pori-pori berkurang, lapisan lempung di sekitarnya kehilangan penopang dan memampat. Tanah pun turun.",
+        "==Pemampatan ini sebagian besar bersifat permanen.== Spons yang sudah kempis tidak mengembang lagi hanya karena penyedotan berhenti, karena susunan butir tanahnya sudah berubah. Peneliti ITB memperkirakan 80 sampai 90 persen penurunan tanah Jakarta berkaitan dengan pengambilan air tanah yang berlebihan. Menghentikan pompa bisa memperlambat penurunan, tetapi tidak mengangkat tanah yang sudah turun."
+      ]
+    },
+    {
+      "h": "Bukan cuma pompa: tanah lunak, beban gedung, dan tektonik",
+      "p": [
+        "Air tanah adalah tombol utamanya, tetapi bukan satu-satunya faktor. Jakarta berdiri di atas endapan aluvial muda: lapisan lempung dan pasir yang diendapkan sungai-sungai selama ribuan tahun dan belum memadat sepenuhnya. Tanah seperti ini memang memampat perlahan secara alami, bahkan tanpa dipompa sama sekali.",
+        "Di atas tanah lunak itu, kota menumpuk beban yang luar biasa: gedung bertingkat, jalan layang, dan infrastruktur yang beratnya menekan lapisan lempung. Para peneliti merangkum empat penyebab penurunan tanah Jakarta: pengambilan air tanah yang berlebihan, beban bangunan dan konstruksi, pemampatan alami tanah aluvial, dan aktivitas tektonik. Dari keempatnya, tektonik dinilai paling kecil sumbangannya, sementara penyedotan air tanah adalah faktor dominan.",
+        "Kombinasi ini menjelaskan pola petanya. Wilayah utara paling dekat ke laut, tanahnya paling muda dan lunak, dan di sanalah kawasan industri serta permukiman padat memompa air tanah dalam jumlah besar.",
+        "Penurunan tanah juga mengundang masalah turunan. Saat permukaan tanah turun dan muka air tanah merosot, air laut merangsek masuk ke lapisan penyimpan air, fenomena yang disebut *intrusi air laut*, sehingga air sumur di kawasan pesisir berubah payau. Karena penurunan tidak terjadi merata, bangunan dan jalan juga bisa retak: satu sisi turun lebih cepat daripada sisi lainnya."
+      ]
+    },
+    {
+      "h": "Bukti yang terlihat mata: Muara Baru dan banjir rob",
+      "img": {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/b/b8/Flood_2007_-_Taxi_drowned.jpg",
+        "alt": "Sebuah taksi terendam hampir seluruh badan mobilnya dalam banjir besar Jakarta tahun 2007",
+        "caption": "Taksi terendam banjir besar Jakarta, Februari 2007. Banjir dan rob adalah wajah paling terlihat dari penurunan tanah: air makin mudah masuk, dan makin sulit keluar.",
+        "credit": "gajah mada (via Flickr)",
+        "license": "CC BY-SA 2.0",
+        "page": "https://commons.wikimedia.org/wiki/File:Flood_2007_-_Taxi_drowned.jpg"
+      },
+      "p": [
+        "Di Muara Baru, Penjaringan, penurunan tanah bukan lagi angka di jurnal. Kawasan ini termasuk yang paling parah: pengukuran GPS pada 2015 sampai 2019 mencatat laju penurunan hampir 6,2 cm per tahun di sana, sementara Jakarta bagian selatan rata-rata hanya sekitar 1,16 cm per tahun. Rumah dan jalan yang dulu berada di atas permukaan laut kini berada di bawahnya, dilindungi tembok laut yang harus terus ditinggikan.",
+        "Setiap air laut pasang tinggi, warga berhadapan dengan *banjir rob*, genangan air laut yang masuk ke daratan karena daratannya sudah lebih rendah daripada permukaan laut. Rob bukan banjir hujan: ia datang mengikuti jadwal pasang, merembes lewat saluran dan celah tembok, lalu surut mengikuti surutnya laut. Semakin tanah turun, semakin sering dan semakin dalam rob datang.",
+        "Tembok laut pun ikut turun bersama tanah yang menopangnya, jadi perlindungannya memiliki batas waktu. Inilah lingkaran yang membuat Jakarta Utara unik: kota ini tidak menunggu laut datang, kotanya sendiri yang bergerak turun menemui laut.",
+        "Warga menyesuaikan diri dengan cara mereka sendiri: meninggikan lantai rumah sedikit demi sedikit setiap beberapa tahun, memasang pompa air di depan pintu, dan memperlakukan musim rob seperti musim hujan, sesuatu yang dijadwalkan, bukan lagi kejutan."
+      ]
+    },
+    {
+      "h": "Laut memang naik, tapi bukan pemeran utama",
+      "kind": "interpretasi",
+      "p": [
+        "Kenaikan muka laut global itu nyata dan lajunya meningkat. Analisis NASA mencatat laut global naik 0,59 cm sepanjang 2024, lebih tinggi dari perkiraan 0,43 cm, terutama karena air laut memuai saat menghangat. Dalam tiga dekade sejak 1993, muka laut global sudah naik sekitar 10 cm.",
+        "Bandingkan dengan Jakarta Utara yang turun belasan sentimeter dalam satu tahun di titik terburuknya. ==Dalam setahun, tanah di titik terburuk Jakarta bisa turun lebih jauh daripada kenaikan laut global selama belasan tahun.== Artinya, kalau Jakarta suatu hari tenggelam, penyebab utamanya bukan laut yang naik menemui kota, melainkan kota yang turun menemui laut.",
+        "Perbedaan ini penting karena menentukan obatnya. Kenaikan muka laut adalah masalah global yang tidak bisa diselesaikan Jakarta sendirian. Penurunan tanah, sebaliknya, sebagian besar adalah masalah lokal dengan penyebab lokal, dan karena itu jauh lebih bisa dikendalikan dari Jakarta sendiri."
+      ]
+    },
+    {
+      "h": "Jakarta tidak sendirian: Semarang, Bangkok, sampai Manila",
+      "p": [
+        "Studi tim internasional yang dipimpin Nanyang Technological University, Singapura, memetakan 48 kota pesisir terbesar dunia dengan radar satelit pada 2014 sampai 2020. Hasilnya: kota-kota yang tanahnya turun paling cepat terkonsentrasi di Asia, dengan kecepatan median 16,2 mm per tahun, dan sebagian wilayah kota turun sampai 43 mm per tahun dalam pengukuran tersebut. Jakarta termasuk kota yang paling disorot dalam studi itu karena luas wilayah penurunannya dan banyaknya penduduk yang tinggal di atas tanah yang sedang bergerak turun.",
+        "Di Indonesia, pesisir utara Semarang dan Demak di Jawa Tengah mengalami nasib serupa, dengan banjir rob yang sudah menjadi agenda tahunan. Di Filipina, wilayah Bulacan di utara Manila mencatat laju penurunan yang ekstrem dalam berbagai pengukuran satelit. Polanya sama di mana-mana: kota delta bertanah lunak bertemu penyedotan air tanah besar-besaran.",
+        "Namun ada juga kabar baik dari kawasan yang sama. Bangkok pernah turun sampai sekitar 10 cm per tahun pada akhir 1970-an dan awal 1980-an. Setelah pemerintah Thailand mengatur pompa air tanah dengan ketat, mengenakan biaya pengambilan, dan menyediakan air permukaan sebagai gantinya, laju penurunan Bangkok melambat ke kisaran 1 sampai 2 cm per tahun."
+      ]
+    },
+    {
+      "h": "Yang sedang dicoba: air pipa, aturan sumur, dan tembok raksasa",
+      "p": [
+        "Obat paling mendasar adalah membuat orang berhenti memompa, dan itu hanya mungkin kalau ada penggantinya: air pipa. Jakarta terus memperluas jaringan PAM Jaya, dibarengi pajak pengambilan air tanah yang berlaku sejak 2009 dan aturan pembatasan sumur dalam untuk gedung. Pada 2021, Gubernur DKI Jakarta menerbitkan peraturan yang melarang pengambilan air tanah di sembilan kawasan industri dan di sepanjang 12 ruas jalan.",
+        "Di garis pantai, pemerintah menyiapkan pertahanan yang jauh lebih besar: *Giant Sea Wall*, tanggul laut raksasa sepanjang 575 km yang direncanakan membentang di pesisir utara Jawa, dengan nilai investasi sekitar US$100 miliar dan waktu pembangunan 15 sampai 20 tahun. Tahap awalnya ditargetkan mulai 2027 di Teluk Jakarta, dengan segmen tanggul sekitar 42,82 km, dan di Teluk Semarang.",
+        "Jakarta sebenarnya sudah lama hidup dengan tanggul. Tanggul pantai di pesisir utara sudah dibangun dan ditinggikan berkali-kali, dan rencana induk NCICD, singkatan dari *National Capital Integrated Coastal Development*, sudah digagas sejak 2014 sebagai payung pertahanan pantai ibu kota. *Giant Sea Wall* adalah kelanjutan ambisi itu dalam skala yang jauh lebih besar: bukan hanya Jakarta, melainkan seluruh pesisir utara Jawa.",
+        "Tanggul bisa menahan laut, tetapi ia tidak menghentikan tanah di belakangnya untuk terus turun. Tanpa penghentian penyedotan air tanah, tanggul hanya membeli waktu, dan waktu yang dibeli makin mahal setiap tahunnya."
+      ]
+    },
+    {
+      "h": "Kabar baiknya: kota yang turun bisa direm",
+      "kind": "opini",
+      "p": [
+        "Menurut kami, kisah Jakarta belum selesai ditulis, dan Bangkok adalah buktinya. Penurunan tanah bukan vonis mati. Ia adalah proses yang digerakkan keputusan manusia, terutama keputusan soal dari mana sebuah kota mengambil airnya. Bangkok mengubah keputusannya, dan tanahnya berhenti berlari turun.",
+        "Yang tidak bisa diubah adalah masa lalu. Tanah Jakarta Utara yang sudah turun sekitar 4 meter tidak akan naik lagi. Yang masih bisa dipilih adalah apakah angka itu berhenti di 4 meter, atau bertambah terus sampai peta kota harus digambar ulang.",
+        "Jadi setiap kali mendengar frasa Jakarta tenggelam, ingat versi lengkapnya: Jakarta tenggelam terutama karena tanahnya turun, dan tanahnya turun terutama karena air di bawahnya disedot. Kabar buruknya, penyebabnya adalah kita. Kabar baiknya, penyebabnya adalah kita, dan yang disebabkan manusia bisa dihentikan manusia."
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "t": "LPEM Fakultas Ekonomi dan Bisnis Universitas Indonesia: Addressing Land Subsidence and the Water Crisis in Jakarta",
+      "u": "https://en.lpem.org/bagaimana-mengatasi-penurunan-tanah-dan-krisis-air-di-jakarta-lpem/"
+    },
+    {
+      "t": "IOP Conference Series (Earth and Environmental Science): Results of land subsidence measurement using GPS method in the Jakarta groundwater basin in 2015-2019",
+      "u": "https://iopscience.iop.org/article/10.1088/1755-1315/873/1/012034"
+    },
+    {
+      "t": "NTV News: Memasuki Usia 5 Abad, Jakarta Diharapkan Tak Tenggelam (data BRIN dan IPB University)",
+      "u": "https://www.ntvnews.id/news/01128026/memasuki-usia-5-abad-jakarta-diharapkan-tak-tenggelam"
+    },
+    {
+      "t": "Nanyang Technological University: Rapid land sinking leaves global cities vulnerable to rising seas",
+      "u": "https://www.ntu.edu.sg/ase/news-events/news/rapid-land-sinking-leaves-global-cities-vulnerable-to-rising-seas"
+    },
+    {
+      "t": "NASA: NASA Analysis Shows Unexpected Amount of Sea Level Rise in 2024",
+      "u": "https://www.nasa.gov/missions/jason-cs-sentinel-6/sentinel-6-michael-freilich/nasa-analysis-shows-unexpected-amount-of-sea-level-rise-in-2024"
+    },
+    {
+      "t": "CNA Indonesia: Giant Sea Wall Jakarta ditargetkan dibangun Maret 2027",
+      "u": "https://www.cna.id/indonesia/giant-sea-wall-jakarta-prabowo-2027-53861"
+    },
+    {
+      "t": "Phys.org: How to save a sinking city",
+      "u": "https://phys.org/news/2024-09-city.html"
+    },
+    {
+      "t": "Asia Daily: Jakarta Keeps Sinking as Groundwater Use Deepens Its Crisis",
+      "u": "https://asiadaily.org/news/11998/"
+    }
+  ]
+}

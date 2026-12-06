@@ -1,0 +1,165 @@
+{
+  "id": "aurora-lampu-langit-kutub",
+  "cat": "science",
+  "date": "2026-12-06",
+  "title": "Aurora: kenapa langit kutub bisa menyala hijau, ungu, dan merah?",
+  "dek": "Aurora adalah cahaya dari tabrakan partikel Matahari dengan gas di langit tinggi. Warnanya bukan hiasan acak: hijau, merah, dan ungu masing-masing bercerita gas apa yang ditabrak dan di ketinggian berapa.",
+  "tags": "aurora borealis australis angin-surya magnetosfer badai-geomagnetik oksigen nitrogen",
+  "hook": "Langit Alaska bisa menyala hijau terang di tengah malam yang gelap total. Pelakunya partikel dari Matahari yang menempuh perjalanan sekitar 150 juta km ke Bumi.",
+  "path": "",
+  "image": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/d/d3/Aurora_borealis_over_Eielson_Air_Force_Base%2C_Alaska.jpg",
+    "alt": "Aurora borealis hijau menyala di atas danau beku dan hutan pinus di Alaska pada malam hari",
+    "caption": "Aurora borealis di atas Bear Lake, dekat Pangkalan Angkatan Udara Eielson, Alaska, 18 Januari 2005. Foto ini terpilih sebagai Picture of the Year 2006 di Wikimedia Commons.",
+    "credit": "United States Air Force, foto oleh Senior Airman Joshua Strang",
+    "license": "Public domain",
+    "page": "https://commons.wikimedia.org/wiki/File:Aurora_borealis_over_Eielson_Air_Force_Base,_Alaska.jpg"
+  },
+  "sections": [
+    {
+      "h": "Tirai cahaya di ujung utara dan selatan Bumi",
+      "p": [
+        "Ada malam-malam ketika langit di dekat Kutub Utara berubah jadi panggung cahaya. Pita hijau terang muncul, melengkung seperti tirai, lalu bergerak pelan seperti kain yang ditiup angin. Fenomena ini disebut *aurora borealis* di belahan utara. Kata *borealis* berasal dari Boreas, nama dewa angin utara dalam mitologi Yunani.",
+        "Belahan selatan punya versi sendiri: *aurora australis*, cahaya selatan yang menari di atas Antarktika dan ujung selatan Selandia Baru serta Amerika Selatan. Keduanya adalah fenomena yang sama, hanya panggungnya berbeda kutub. NASA menggambarkannya dengan sederhana: ketika partikel energik dari luar angkasa bertabrakan dengan atom dan molekul di atmosfer, tabrakan itu bisa menimbulkan pijar warna-warni yang kita sebut aurora.",
+        "Yang sering luput disadari: aurora tidak menyala di langit rendah. Pertunjukannya berlangsung di atmosfer atas, dari sekitar 100 km sampai beberapa ratus km di atas kepala kita, jauh di atas jalur pesawat terbang. Dan semua energinya datang dari satu sumber yang jaraknya sekitar 150 juta km dari sini: Matahari."
+      ]
+    },
+    {
+      "h": "Surat berantai dari Matahari: angin surya dan lontaran plasma",
+      "img": {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/5/52/Aurora_australis_ISS.jpg",
+        "alt": "Aurora australis hijau terlihat melengkung mengikuti permukaan Bumi, difoto astronaut dari Stasiun Luar Angkasa Internasional",
+        "caption": "Aurora australis difoto astronaut dari Stasiun Luar Angkasa Internasional pada Agustus 2017, saat stasiun melintasi Samudra Hindia selatan. Dari orbit, aurora tampak seperti pita cahaya yang menempel di lengkung atmosfer.",
+        "credit": "NASA, foto astronaut ISS052-E-63378",
+        "license": "Public domain",
+        "page": "https://commons.wikimedia.org/wiki/File:Aurora_australis_ISS.jpg"
+      },
+      "p": [
+        "Matahari tidak hanya mengirim cahaya dan panas. Ia juga terus-menerus menghembuskan aliran partikel bermuatan, terutama elektron dan proton, ke segala arah. Aliran ini disebut *solar wind* atau angin surya. Bayangkan Matahari seperti alat penyemprot raksasa yang tidak pernah mati: partikel-partikel kecil melesat keluar mengarungi ruang antariksa, termasuk ke arah Bumi.",
+        "Kadang hembusannya jauh lebih kasar. Ledakan besar di Matahari bisa melontarkan awan plasma raksasa berisi partikel bermuatan dan medan magnet. Peristiwa ini disebut *coronal mass ejection* (CME), lontaran massa korona. NASA mencatat CME bisa melaju sampai sekitar 4,8 juta km per jam. Dengan kecepatan seperti itu, awan partikel dari Matahari umumnya tiba di Bumi dalam satu sampai tiga hari.",
+        "Sesampainya di dekat Bumi, partikel-partikel ini tidak langsung menghantam udara. Mereka lebih dulu berhadapan dengan perisai magnetik planet kita."
+      ]
+    },
+    {
+      "h": "Magnetosfer: perisai tak kasat mata yang membelokkan badai",
+      "img": {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/5/58/NASA_magnetosphere_plasma_waves_diagram.png",
+        "alt": "Diagram NASA tentang magnetosfer Bumi: medan magnet digambar sebagai gelembung memanjang yang membelokkan aliran angin surya",
+        "caption": "Skema magnetosfer menurut NASA. Angin surya menekan sisi yang menghadap Matahari, sementara sisi malam memanjang seperti ekor komet. Partikel yang lolos masuk terutama lewat daerah kutub.",
+        "credit": "NASA Goddard Space Flight Center / Mary Pat Hrybyk-Keith",
+        "license": "Public domain",
+        "page": "https://commons.wikimedia.org/wiki/File:NASA_magnetosphere_plasma_waves_diagram.png"
+      },
+      "p": [
+        "Bumi memiliki medan magnet, sama seperti magnet batang, hanya saja skalanya sebesar planet. Wilayah di sekitar Bumi yang dikuasai medan magnet ini disebut *magnetosphere* atau magnetosfer. Fungsinya mirip perisai: sebagian besar partikel angin surya dibelokkan dan dialirkan mengelilingi Bumi, bukan menembus masuk.",
+        "Tanpa perisai ini, partikel bermuatan akan menghantam atmosfer terus-menerus. Magnetosfer bekerja seperti payung saat hujan deras: air tidak berhenti jatuh, tetapi dialirkan ke sisi-sisi payung. Di Bumi, sisi yang menjadi jalur aliran itu adalah daerah kutub. Garis-garis medan magnet Bumi berkumpul di dekat kutub magnetik utara dan selatan, dan sebagian partikel ikut tersalurkan masuk mengikuti garis-garis tersebut.",
+        "Jadi aurora pada dasarnya adalah jejak cahaya dari partikel yang berhasil masuk lewat dua pintu kutub itu. Pertanyaan berikutnya: kenapa jejaknya berwarna-warni?"
+      ]
+    },
+    {
+      "h": "Hijau, merah, ungu: warna adalah identitas gas yang ditabrak",
+      "img": {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/1/1d/Red_and_green_aurora.jpg",
+        "alt": "Aurora berwarna hijau dengan semburat merah di bagian atasnya di langit malam Fairbanks, Alaska",
+        "caption": "Aurora merah dan hijau di Fairbanks, Alaska. Hijau berasal dari oksigen di ketinggian yang lebih rendah, merah dari oksigen yang jauh lebih tinggi.",
+        "credit": "Brocken Inaglory",
+        "license": "CC BY-SA 3.0",
+        "page": "https://commons.wikimedia.org/wiki/File:Red_and_green_aurora.jpg"
+      },
+      "p": [
+        "Di atmosfer atas, partikel dari Matahari menabrak atom dan molekul gas, terutama oksigen dan nitrogen. Tabrakan itu memberi energi tambahan ke atom. Atom yang kelebihan energi tidak bertahan lama dalam keadaan itu: ia membuang kelebihannya dalam bentuk cahaya, lalu kembali tenang. Prinsipnya mirip lampu neon. Di dalam tabung neon, listrik memberi energi ke gas sampai gasnya berpijar. Di langit, peran listrik digantikan oleh hujan partikel dari Matahari.",
+        "==Warna cahaya yang keluar bergantung pada jenis gas dan ketinggian tabrakannya.== Menurut NASA, warna yang paling umum adalah hijau, dihasilkan oksigen yang mendapat energi tambahan pada ketinggian sekitar 100 sampai 200 km di atas permukaan. Oksigen yang sama bisa menghasilkan warna merah, tetapi di tempat yang lebih tinggi, di atas 200 km, tempat udara jauh lebih renggang.",
+        "Nitrogen memberi palet lain. NASA mencatat nitrogen yang mendapat energi tambahan memancarkan cahaya biru pada ketinggian sekitar 100 sampai 200 km. Di bawah 100 km, nitrogen memberi tepian bawah aurora warna merah muda sampai ungu kemerahan. Saat warna-warna ini bertumpuk dalam satu bidang pandang, mata kita bisa melihatnya menyatu menjadi ungu, pink, bahkan putih.",
+        "Itu sebabnya aurora sering tampak berlapis: hijau terang di bagian bawah tirai, merah redup menyapu bagian atasnya, dengan pinggiran ungu di antaranya. Satu foto aurora sebenarnya sedang merekam peta ketinggian atmosfer."
+      ]
+    },
+    {
+      "h": "Kenapa panggungnya selalu mengelilingi kutub",
+      "img": {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/5/56/DEaurora.gif",
+        "alt": "Citra satelit DE-1 menunjukkan aurora sebagai cincin cahaya terang yang mengelilingi kutub di atas permukaan Bumi",
+        "caption": "Aurora difoto satelit DE-1 milik NASA dari orbit rendah. Dari atas, aurora tampak sebagai cincin (oval aurora) yang mengelilingi kutub magnetik, bukan titik tepat di kutub.",
+        "credit": "NASA",
+        "license": "Public domain",
+        "page": "https://commons.wikimedia.org/wiki/File:DEaurora.gif"
+      },
+      "p": [
+        "Kalau aurora digambar dari luar angkasa, bentuknya bukan titik di kutub, melainkan cincin cahaya yang mengelilingi kutub magnetik. Cincin ini disebut *auroral oval*, oval aurora. UCAR, lembaga riset atmosfer di Amerika Serikat, menjelaskan bahwa partikel dari letupan Matahari masuk ke atmosfer di wilayah oval ini.",
+        "Alasannya kembali ke bentuk medan magnet. Garis-garis medan magnet Bumi keluar dan masuk planet di dekat kutub, seperti benang yang dijahit menembus dua ujung Bumi. Partikel bermuatan terikat mengikuti garis-garis itu, jadi mereka hanya bisa turun ke atmosfer di sekitar kutub. Ibarat corong raksasa: air yang dituang dari segala arah akhirnya hanya keluar lewat lubang di bagian bawah, dan di Bumi lubang itu ada dua, di kedua kutubnya.",
+        "Oval ini tidak diam. Saat badai geomagnetik menguat, oval membesar dan bergeser ke lintang yang lebih rendah. Di situlah aurora sesekali mengunjungi tempat yang biasanya tidak kebagian, dari Eropa tengah sampai, pada malam-malam ekstrem, wilayah tropis."
+      ]
+    },
+    {
+      "h": "1859: malam ketika aurora turun ke daerah tropis",
+      "p": [
+        "Pada 1 September 1859, astronom Inggris Richard Carrington sedang menggambar bintik Matahari ketika melihat dua gumpalan cahaya putih menyala terang di permukaan Matahari. Itu adalah catatan pertama tentang *solar flare*, ledakan cahaya di Matahari. Sekitar 17,6 jam kemudian, awan partikelnya menghantam Bumi dan memicu badai geomagnetik terbesar dalam sejarah pencatatan.",
+        "Langit malam di seluruh dunia meledak warna. Aurora terlihat sampai ke Kuba, Bahama, Jamaika, El Salvador, dan Hawaii. Di sebagian Amerika Serikat, cahayanya cukup terang untuk membaca koran di malam hari. Penambang emas di Pegunungan Rocky terbangun dan menyiapkan sarapan karena mengira hari sudah pagi.",
+        "Teknologi ikut kacau. Jaringan telegraf, satu-satunya jaringan listrik antarkota saat itu, mengalami gangguan di Eropa dan Amerika Utara. Ada laporan percikan api menyembur dari peralatan telegraf, operator tersengat listrik, dan kertas terbakar. Peristiwa ini sekarang dikenal sebagai *Carrington Event*, dan sampai hari ini menjadi patokan badai Matahari terburuk yang pernah tercatat."
+      ]
+    },
+    {
+      "h": "Mei 2024: badai terkuat dalam dua dekade mengunjungi tropis",
+      "p": [
+        "Versi modernnya terjadi pada Mei 2024. Selama sepekan pertama bulan itu, NASA mencatat 82 *flare* besar dan serangkaian CME dari satu wilayah aktif raksasa di Matahari. Awan-awan partikel itu tiba di Bumi mulai 10 Mei dan memicu badai geomagnetik berkekuatan G5, tingkat tertinggi pada skala NOAA, dan yang pertama sejak 2003.",
+        "Hasilnya, aurora borealis terlihat jauh sampai Florida, Meksiko, dan Puerto Riko, tempat yang biasanya tidak pernah kebagian. NASA menyebut badai ini yang terkuat menghantam Bumi dalam dua dekade, dan pertunjukan auroranya mungkin termasuk yang terkuat dalam catatan 500 tahun terakhir.",
+        "Kali ini dunia lebih siap. Pusat prakiraan cuaca antariksa NOAA mengirim pemberitahuan ke operator jaringan listrik dan satelit komersial sebelum badai tiba. Dampak yang dilaporkan relatif ringan: gangguan kecil pada jaringan listrik dan layanan satelit. Badai itu juga mengingatkan bahwa keindahan aurora dan risiko teknologinya datang dari paket yang sama."
+      ]
+    },
+    {
+      "h": "Benarkah aurora bisa bersuara?",
+      "p": [
+        "Selama ratusan tahun, penjelajah dan penduduk wilayah utara melaporkan aurora kadang disertai bunyi: tepukan pelan, kresek seperti kertas diremas, atau desis halus. Banyak ilmuwan dulu menganggapnya cerita rakyat, karena sumber cahaya aurora berada sekitar 100 km di atas tanah, terlalu jauh untuk bisa didengar.",
+        "Peneliti akustik Unto K. Laine dari Aalto University, Finlandia, membuktikan ceritanya tidak sesederhana itu. Pada 2012, timnya melokalisasi sumber bunyi yang menyertai aurora hanya sekitar 70 meter di atas permukaan tanah, jauh lebih rendah daripada cahayanya. Pada 2016, Laine mengajukan penjelasannya: pada malam yang dingin dan tenang, terbentuk *inversion layer*, lapisan udara tempat muatan listrik terperangkap seperti di bawah tutup panci.",
+        "Saat badai geomagnetik tiba, muatan yang terperangkap itu terlepas sekaligus dan menimbulkan bunyi letupan serta kresek. Hipotesis ini menjelaskan kenapa bunyi aurora hanya terdengar saat cuaca sangat tenang. Statusnya sampai sekarang masih hipotesis yang diperdebatkan, tetapi rekaman dan pengukurannya nyata: aurora memang kadang punya *soundtrack* sendiri."
+      ]
+    },
+    {
+      "h": "Aurora adalah alarm yang indah",
+      "kind": "interpretasi",
+      "p": [
+        "Ada cara lain membaca aurora: ia adalah bukti visual bahwa perisai Bumi sedang bekerja. Setiap tirai cahaya berarti ada energi dari Matahari yang sedang dibelokkan, disalurkan, dan dibuang dengan aman ke atmosfer atas. Langit yang menyala itu, dalam arti tertentu, adalah tanda perisai kita sedang menahan pukulan.",
+        "==Semakin besar badainya, semakin indah auroranya, dan semakin serius pula risiko yang menempel padanya.== Carrington Event hanya menghanguskan jaringan telegraf karena memang baru itu teknologi yang ada. Badai sekelas itu hari ini akan berhadapan dengan satelit, GPS, dan jaringan listrik satu benua. Mei 2024 menunjukkan sisi baiknya: dengan peringatan dini, dampak terburuk bisa diredam.",
+        "Jadi aurora bukan cuma tontonan. Ia pengingat berkala bahwa Bumi tinggal di lingkungan antariksa yang aktif, dan bahwa kita bertahan karena punya perisai magnetik dan, sekarang, sistem peringatan yang makin baik."
+      ]
+    },
+    {
+      "h": "Mau lihat sendiri? Ini cara berburu aurora",
+      "kind": "opini",
+      "p": [
+        "Menurut kami, aurora termasuk pengalaman yang layak masuk daftar sekali seumur hidup. Kuncinya tiga: gelap, jauh ke utara atau selatan, dan sabar. Jauhi polusi cahaya kota besar, lalu pilih malam musim dingin setempat, ketika malam paling panjang di wilayah seperti Alaska, Islandia, Norwegia utara, atau Finlandia.",
+        "Waktu terbaik secara statistik adalah sekitar *equinox*, pergantian musim pada Maret dan September, ketika geometri medan magnet Bumi paling mudah menerima energi angin surya. Pantau juga prakiraan cuaca antariksa: untuk lintang menengah, aurora biasanya mulai terlihat saat indeks Kp, skala aktivitas geomagnetik dari 0 sampai 9, mencapai 5 atau lebih.",
+        "Satu trik terakhir: kamera ponsel dalam mode malam sering menangkap aurora lebih jelas daripada mata telanjang, karena sensornya mengumpulkan cahaya lebih lama. Jadi kalau langit terlihat hanya seperti kabut kehijauan samar, arahkan kamera dulu. Bisa jadi tirai cahayanya sedang menari di sana, menunggu untuk terlihat."
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "t": "NASA Science: Auroras",
+      "u": "https://science.nasa.gov/sun/auroras/"
+    },
+    {
+      "t": "NASA Earth Observatory: Purple Haze Aurora",
+      "u": "https://science.nasa.gov/earth/earth-observatory/purple-haze-aurora/"
+    },
+    {
+      "t": "UCAR Center for Science Education: Auroras: The Northern and Southern Lights",
+      "u": "https://scied.ucar.edu/learning-zone/sun-space-weather/aurora"
+    },
+    {
+      "t": "National Park Service: Aurora Borealis: A Brief Overview",
+      "u": "https://www.nps.gov/articles/aurora.htm"
+    },
+    {
+      "t": "NASA Science: How NASA Tracked the Most Intense Solar Storm in Decades",
+      "u": "https://science.nasa.gov/science-research/heliophysics/how-nasa-tracked-the-most-intense-solar-storm-in-decades/?sfnsn=mo"
+    },
+    {
+      "t": "Aalto University: Acoustics researcher finds explanation for auroral sounds",
+      "u": "https://www.aalto.fi/en/news/acoustics-researcher-finds-explanation-for-auroral-sounds"
+    },
+    {
+      "t": "Wikipedia: Carrington Event",
+      "u": "https://en.wikipedia.org/wiki/Carrington_Event"
+    }
+  ]
+}

@@ -1,0 +1,172 @@
+{
+  "cat": "biografi",
+  "date": "2026-12-06",
+  "dek": "Alan Turing merancang cikal bakal komputer modern dan memimpin pemecahan kode Enigma Nazi di Bletchley Park. Tapi pada 1952 Inggris menghukumnya karena ia gay. Pengampunan resmi baru datang 59 tahun setelah ia meninggal.",
+  "hook": "Wajah Alan Turing sekarang tercetak di uang 50 pound Inggris. Pada 1952, negara yang sama menghukumnya karena homoseksualitas, dan menghancurkan sisa hidupnya.",
+  "id": "alan-turing-pemecah-enigma",
+  "image": {
+    "alt": "Mesin Bombe rekonstruksi di Bletchley Park dilihat dari depan: deretan drum berputar berjajar memenuhi rangka mesin",
+    "caption": "Bombe, mesin elektromekanik rancangan Alan Turing yang disempurnakan Gordon Welchman untuk memburu kunci Enigma. Yang tampak di foto adalah rekonstruksi yang masih berfungsi di Bletchley Park, markas pemecah kode Inggris.",
+    "credit": "Ted Coles",
+    "license": "CC0",
+    "page": "https://commons.wikimedia.org/wiki/File:RebuiltBombeFrontView.jpg",
+    "src": "https://upload.wikimedia.org/wikipedia/commons/b/b1/RebuiltBombeFrontView.jpg"
+  },
+  "path": "",
+  "sections": [
+    {
+      "h": "Mesin komputer yang lahir sebagai khayalan di atas kertas",
+      "img": {
+        "alt": "Model fisik mesin Turing karya Mike Davey: gulungan pita panjang dengan kepala baca-tulis di tengahnya, dipamerkan di Harvard University",
+        "caption": "Mesin Turing tidak pernah dibangun oleh Turing sendiri — ia cuma alat berpikir di atas kertas. Model fisik seperti karya Mike Davey ini baru dibuat puluhan tahun kemudian, untuk memamerkan idenya.",
+        "credit": "Rocky Acosta",
+        "license": "CC BY",
+        "page": "https://commons.wikimedia.org/wiki/File:Turing_Machine_Model_Davey_2012.jpg",
+        "src": "https://upload.wikimedia.org/wikipedia/commons/0/03/Turing_Machine_Model_Davey_2012.jpg"
+      },
+      "p": [
+        "Alan Mathison Turing lahir di London pada 23 Juni 1912. Ia matematikawan cemerlang dari King's College, Cambridge — dan pada usia 24 tahun, ia pada dasarnya menemukan komputer, jauh sebelum komputer sungguhan ada.",
+        "Tahun 1936 ia menerbitkan makalah berjudul *On Computable Numbers*. Di dalamnya ia membayangkan sebuah mesin sederhana yang tidak pernah ia bangun: selembar pita yang sangat panjang, terbagi menjadi kotak-kotak, plus sebuah kepala yang bisa membaca simbol di satu kotak, menulis atau menghapusnya, lalu bergerak maju-mundur mengikuti tabel aturan.",
+        "Analogi gampangnya begini: bayangkan juru masak yang hanya boleh bekerja mengikuti kartu resep langkah demi langkah, dengan catatan yang ditulis di pita kertas tanpa ujung. Kedengarannya primitif, tetapi Turing membuktikan mesin sesederhana itu bisa meniru mesin hitung apa pun, asalkan diberi aturan yang tepat. Inilah yang sekarang disebut **mesin Turing**, dan versi satu mesin untuk semua tugas darinya adalah cikal bakal konsep program komputer.",
+        "Di makalah yang sama, ia juga memetakan batasnya. Ada soal yang tidak akan pernah bisa dijawab mesin mana pun, secepat apa pun ia bekerja — misalnya menebak apakah sebuah program akan berhenti atau berputar selamanya, yang kini disebut *halting problem*. Ilmu komputer lahir lengkap dengan peta wilayah yang tidak akan pernah bisa dijelajahinya."
+      ]
+    },
+    {
+      "h": "Enigma: mesin sandi yang kuncinya berganti setiap tengah malam",
+      "img": {
+        "alt": "Mesin Enigma Jerman: keyboard seperti mesin tik, tiga rotor di bagian atas, dan papan colok berkabel di bagian depan",
+        "caption": "Mesin Enigma. Kombinasi rotor dan papan coloknya menghasilkan sekitar 159 kuintiliun kemungkinan pengaturan — dan semuanya diganti setiap hari.",
+        "credit": "United States Government (CIA)",
+        "license": "Public domain",
+        "page": "https://commons.wikimedia.org/wiki/File:Enigma-Machine.jpg",
+        "src": "https://upload.wikimedia.org/wikipedia/commons/c/c3/Enigma-Machine.jpg"
+      },
+      "p": [
+        "Tiga tahun setelah makalah itu terbit, Eropa berperang. Jerman melindungi komunikasi militernya dengan Enigma, mesin sandi berbentuk seperti mesin tik, dilengkapi tiga rotor — cakram berputar berisi kabel — dan papan colok (*plugboard*) yang menukar pasangan-pasangan huruf.",
+        "Cara kerjanya begini: setiap tombol ditekan, arus listrik mengalir melewati rotor, sehingga satu huruf berubah menjadi huruf lain yang tampak acak. Karena rotor ikut bergerak setiap kali tombol ditekan, huruf yang sama bisa berubah menjadi huruf yang berbeda di tengah satu pesan yang sama. Pengaturannya diganti setiap tengah malam, jadi kunci kemarin tidak berguna lagi hari ini.",
+        "Jumlah kemungkinan pengaturannya astronomis: untuk Enigma militer, angkanya sekitar 159 kuintiliun. Memeriksa satu per satu dengan tangan jelas mustahil, apalagi satu hari hanya menyediakan waktu 24 jam sebelum kuncinya berganti lagi.",
+        "Kabar baiknya, Inggris tidak mulai dari nol. Matematikawan Polandia, terutama Marian Rejewski, sudah memecahkan Enigma versi awal sejak tahun 1932. Pada 1939, beberapa minggu sebelum perang pecah, mereka membagikan metode dan replika mesin mereka kepada Inggris dan Prancis."
+      ]
+    },
+    {
+      "h": "Bletchley Park dan Hut 8: berpacu dengan kapal selam",
+      "img": {
+        "alt": "Gedung utama Bletchley Park, rumah besar dengan danau kecil di depannya, tempat markas pemecah kode Inggris berada",
+        "caption": "Gedung utama Bletchley Park. Di balik rumah besar yang tampak tenang ini, ribuan orang bekerja memecahkan sandi Jerman — dan tidak boleh menceritakannya kepada siapa pun.",
+        "credit": "Matt Crypto",
+        "license": "Public domain",
+        "page": "https://commons.wikimedia.org/wiki/File:Bletchley_Park.jpg",
+        "src": "https://upload.wikimedia.org/wikipedia/commons/6/6e/Bletchley_Park.jpg"
+      },
+      "p": [
+        "September 1939, Turing melapor ke Bletchley Park, sebuah rumah besar di pedesaan Inggris yang diam-diam dijadikan markas Government Code and Cypher School, lembaga pemecah kode Inggris — cikal bakal GCHQ, badan intelijen sinyal Inggris saat ini.",
+        "Turing memimpin Hut 8, unit yang menyerang Enigma angkatan laut Jerman, varian tersulit sekaligus paling menentukan. Dari pesan-pesan itulah posisi kapal selam U-boat, yang memburu konvoi kapal dagang Sekutu di Samudra Atlantik, bisa dilacak dan dihindari. Rekan terdekatnya di Hut 8 antara lain Joan Clarke, salah satu pemecah kode terbaik di Bletchley.",
+        "Skala operasinya raksasa untuk ukuran sebuah rahasia. Pada akhir perang, sekitar 9.000 orang bekerja di Bletchley Park, dan kira-kira tiga perempatnya adalah perempuan — banyak di antaranya mengoperasikan mesin-mesin pemecah kode siang dan malam.",
+        "Semua itu rahasia negara tingkat tertinggi. Program *Ultra*, sebutan untuk intelijen hasil pemecahan Enigma, baru dibuka ke publik pada era 1970-an. Turing pulang dari perang dengan tanda jasa OBE, tetapi hampir tidak ada orang di luar lingkaran rahasia yang tahu jasa itu untuk apa."
+      ]
+    },
+    {
+      "h": "Bombe: mesin yang membuang kemungkinan, bukan menebak jawaban",
+      "img": {
+        "alt": "Drum-drum Bombe yang sedang berputar, difoto dari dekat: tiga baris drum yang mewakili tiga rotor Enigma",
+        "caption": "Drum Bombe yang berputar. Tiga baris drum meniru tiga rotor Enigma; mesin berhenti hanya ketika menemukan pengaturan yang lolos dari uji.",
+        "credit": "Ted Coles",
+        "license": "CC0",
+        "page": "https://commons.wikimedia.org/wiki/File:Rotating_upper_bombe_drum.jpg",
+        "src": "https://upload.wikimedia.org/wikipedia/commons/6/60/Rotating_upper_bombe_drum.jpg"
+      },
+      "p": [
+        "Masalah Hut 8 adalah waktu. Kunci Enigma berganti tiap tengah malam, jadi setiap hari adalah perlombaan baru. Turing merancang jalan pintas yang cerdik: jangan mencari kunci yang benar — singkirkan kunci yang pasti salah, dan lakukan itu dengan kecepatan mesin.",
+        "Senjata utamanya adalah *crib*: tebakan cerdas soal isi pesan. Operator Jerman juga manusia yang punya kebiasaan — banyak pesan dibuka dengan laporan cuaca atau frasa baku yang itu-itu lagi. Kalau potongan isi pesan bisa ditebak, potongan itu bisa diuji ke semua pengaturan rotor.",
+        "Mesin untuk mengujinya adalah Bombe, yang dirancang Turing dan disempurnakan Gordon Welchman lewat tambahan *diagonal board* (papan diagonal) yang memangkas pekerjaan mesin secara drastis. Bombe pada dasarnya meniru puluhan mesin Enigma sekaligus: drum-drumnya berputar mencoba posisi demi posisi, dan hanya berhenti pada pengaturan yang tidak bertentangan dengan *crib*.",
+        "Bombe pertama, yang dijuluki Victory, mulai bekerja pada Maret 1940. Setelah itu lebih dari 200 Bombe dibangun di Inggris, belum termasuk versi angkatan laut Amerika yang lebih cepat. Setiap pemberhentian mesin masih harus diperiksa manusia, tetapi pekerjaan yang tadinya mustahil selesai dalam sehari menjadi mungkin.",
+        "Seberapa besar dampaknya? Perkiraan yang paling sering dikutip para sejarawan: pemecahan Enigma memperpendek Perang Dunia II sekitar dua tahun dan menyelamatkan jutaan nyawa. Angka pastinya tidak akan pernah bisa dibuktikan, tetapi arah umumnya tidak disangkal — tanpa Hut 8, perang di Atlantik bisa berjalan jauh lebih buruk bagi Sekutu."
+      ]
+    },
+    {
+      "h": "Setelah perang: komputer beneran, dan pertanyaan apakah mesin bisa berpikir",
+      "p": [
+        "Perang selesai, Turing kembali ke ide lamanya: membangun mesin universal sungguhan. Tahun 1946 ia menulis rancangan ACE (*Automatic Computing Engine*), salah satu desain komputer berprogram tersimpan yang paling awal dan paling rinci. Ia kemudian bekerja di Universitas Manchester, pada komputer-komputer elektronik generasi pertama Inggris.",
+        "Tahun 1950 ia menerbitkan makalah lain yang umurnya sama panjang: *Computing Machinery and Intelligence*. Di sana ia mengajukan pertanyaan bisakah mesin berpikir — lalu menggantinya dengan permainan yang ia sebut *imitation game*, yang kini dikenal dunia sebagai **tes Turing**.",
+        "Aturannya sederhana: seorang penanya bertukar pesan teks dengan dua lawan bicara yang tidak terlihat, satu manusia dan satu mesin. Kalau penanya tidak bisa membedakan mana yang mesin, kata Turing, kita kehabisan alasan untuk menolak menyebut mesin itu berpikir. Perdebatan soal tes ini masih berjalan sampai era kecerdasan buatan modern, dan kerangka berpikirnya tetap yang ia tulis pada 1950.",
+        "Ia juga sempat meneliti hal yang sama sekali berbeda: bagaimana pola seperti belang pada kulit hewan bisa terbentuk, lewat makalah morfogenesis tahun 1952. Rentang minatnya memang selebar itu."
+      ]
+    },
+    {
+      "h": "1952: negara yang ia selamatkan berbalik menghukumnya",
+      "p": [
+        "Awal 1952, rumah Turing di Manchester dibobol maling. Saat melapor ke polisi, ia bercerita terbuka soal hubungannya dengan seorang pemuda bernama Arnold Murray. Masalahnya, di Inggris tahun 1952, hubungan sesama jenis adalah tindak pidana.",
+        "Turing didakwa melakukan *gross indecency* — ketidaksenonohan berat — pasal era Victoria yang dipakai untuk menghukum hubungan homoseksual. Ia mengaku bersalah, dan dijatuhi hukuman percobaan dengan syarat menjalani terapi hormon estrogen selama setahun. Praktik ini dikenal sebagai kebiri kimiawi (*chemical castration*): pemberian hormon yang menekan hasrat seksual dan mengubah tubuh penerimanya.",
+        "Izin akses keamanannya dicabut. Ia tidak bisa lagi bekerja untuk GCHQ, penerus lembaga tempat ia berjasa selama perang. Negaranya memperlakukan pahlawan perang itu sebagai risiko keamanan — semata-mata karena orientasi seksualnya."
+      ]
+    },
+    {
+      "h": "Apel di samping tempat tidur",
+      "p": [
+        "Pada 7 Juni 1954, Turing meninggal di rumahnya di Wilmslow, dalam usia 41 tahun. Penyebab kematiannya adalah keracunan sianida. Di samping tempat tidurnya ditemukan sebuah apel yang baru dimakan separuh.",
+        "Pemeriksaan resmi menyimpulkan kematiannya sebagai bunuh diri. Sebagian sejarawan belakangan mempertanyakan kesimpulan itu dan membuka kemungkinan kecelakaan, mengingat Turing gemar bereksperimen kimia di rumah. Tetapi kesimpulan pemeriksaan resmilah yang tercatat, dan kisah apel itu terlanjur melekat pada namanya.",
+        "Ironisnya, saat itu hampir tidak ada yang tahu jasa terbesarnya. Kisah Enigma masih merupakan rahasia negara. Dunia berutang nyawa kepada seseorang yang namanya tidak bisa mereka sebut."
+      ]
+    },
+    {
+      "h": "Pengampunan yang datang 59 tahun terlambat",
+      "img": {
+        "alt": "Patung perunggu Alan Turing duduk di bangku taman di Sackville Park, Manchester, sambil memegang sebuah apel",
+        "caption": "Patung Alan Turing di Sackville Park, Manchester, diresmikan pada 23 Juni 2001. Ia digambarkan duduk sambil memegang apel — benda yang selamanya terikat dengan kematiannya.",
+        "credit": "Lmno",
+        "license": "CC BY-SA 3.0",
+        "page": "https://commons.wikimedia.org/wiki/File:Alan_Turing_Memorial_Closer.jpg",
+        "src": "https://upload.wikimedia.org/wikipedia/commons/b/b8/Alan_Turing_Memorial_Closer.jpg"
+      },
+      "p": [
+        "Rehabilitasi nama Turing berjalan lambat, selangkah demi selangkah. Tahun 2009, Perdana Menteri Gordon Brown menyampaikan permintaan maaf resmi dari pemerintah Inggris atas perlakuan terhadap Turing, setelah kampanye publik yang besar.",
+        "Pada 24 Desember 2013, Ratu Elizabeth II menandatangani grasi kerajaan (*royal pardon*) untuk Turing — langkah yang sangat jarang, diberikan lewat hak prerogatif kerajaan atas permintaan Menteri Kehakiman Chris Grayling. Pemerintah Inggris menyebut hukuman Turing dulu sebagai hukuman yang tidak adil dan diskriminatif.",
+        "Tahun 2017, giliran ribuan orang lain. Undang-Undang Kepolisian dan Kejahatan 2017 memuat ketentuan yang dijuluki **Alan Turing Law**: pengampunan anumerta bagi ribuan laki-laki yang pernah dihukum memakai undang-undang anti-homoseksual yang sudah dicabut. Nama Turing dipakai untuk menebus orang-orang yang tidak punya nama besar untuk diperjuangkan.",
+        "Dan pada 23 Juni 2021, tepat pada hari ulang tahunnya yang ke-109, Bank of England merilis uang kertas 50 pound bergambar Turing. Di uang itu ada foto dirinya dari tahun 1951, pita bergaya *ticker tape* berisi tanggal lahirnya dalam kode biner, dan kutipan perkataannya dari tahun 1949: ini baru cicipan dari apa yang akan datang, dan baru bayangan dari apa yang akan terjadi."
+      ],
+      "kind": "interpretasi"
+    },
+    {
+      "h": "Warisan yang masih kita pakai setiap hari",
+      "kind": "opini",
+      "p": [
+        "Menurut kami, kisah Turing punya dua warisan yang sama besarnya. Yang pertama bersifat teknis: setiap kali kamu membuka laptop atau ponsel, kamu memakai keturunan gagasan yang ia tulis pada 1936, saat komputer bahkan belum ada. Penghargaan tertinggi di dunia ilmu komputer pun memakai namanya — Turing Award, yang diberikan sejak 1966 dan sering disebut sebagai Nobel-nya komputasi.",
+        "Yang kedua lebih gelap, dan sama pentingnya. Turing menunjukkan bahwa sebuah negara bisa sangat bergantung pada seseorang, lalu menghancurkannya hanya karena ia berbeda — dan baru mengaku salah lebih dari setengah abad kemudian, saat orangnya sudah lama meninggal.",
+        "==Grasi dan uang kertas tidak menghidupkan siapa pun. Tetapi keduanya adalah pengakuan bahwa yang salah bukan Turing — yang salah adalah hukumnya.==",
+        "Mungkin itu sebabnya wajahnya pas berada di uang 50 pound: pengingat yang beredar dari tangan ke tangan bahwa kejeniusan tidak selalu datang dalam kemasan yang nyaman bagi zamannya. Dan bahwa keadilan yang datang terlambat tetap lebih baik daripada tidak datang sama sekali — walaupun bagi Turing sendiri, keadilan itu datang 59 tahun terlalu lambat."
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "t": "GCHQ: Alan Turing",
+      "u": "https://www.gchq.gov.uk/information/alan-turing"
+    },
+    {
+      "t": "GOV.UK: Royal pardon for WW2 code-breaker Dr Alan Turing",
+      "u": "https://www.gov.uk/government/news/royal-pardon-for-ww2-code-breaker-dr-alan-turing"
+    },
+    {
+      "t": "Bank of England: Alan Turing to be the face of new £50 note",
+      "u": "https://www.bankofengland.co.uk/-/media/boe/files/news/2019/july/alan-turing-to-be-the-face-of-new-50-note.pdf"
+    },
+    {
+      "t": "Stanford Encyclopedia of Philosophy: Alan Turing",
+      "u": "https://plato.stanford.edu/entries/turing/"
+    },
+    {
+      "t": "Surrey County Council: Alan Turing (1912 to 1954)",
+      "u": "https://www.surreycc.gov.uk/culture-and-leisure/history-centre/marvels/alan-turing"
+    },
+    {
+      "t": "Bletchley Park: Rolf Noskwith, Hut 8 Crib Room (transkrip sejarah lisan)",
+      "u": "https://bletchleypark.org.uk/wp-content/uploads/record_attachments/1457.pdf"
+    },
+    {
+      "t": "Wikipedia: Alan Turing",
+      "u": "https://en.wikipedia.org/wiki/Alan_Turing"
+    }
+  ],
+  "tags": "alan turing enigma bletchley bombe komputer perang dunia",
+  "title": "Alan Turing: pemecah kode Enigma yang dihukum oleh negaranya sendiri"
+}
