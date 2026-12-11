@@ -19,10 +19,10 @@
     "notes": "Pemilik minta tayang 20.00 WIB 2026-12-11 (chat). Caption tanpa keterangan AI dan tanpa pertanyaan penutup. | disetujui otomatis 20.00 WIB sesuai jadwal pemilik."
   },
   "post": {
-    "status": "queued",
-    "at": null,
-    "media_id": null,
-    "permalink": null,
+    "status": "posted",
+    "at": "2026-12-11T13:39:23.844Z",
+    "media_id": "17899967241614729",
+    "permalink": "https://www.instagram.com/reel/Dgz2sNduVBz/",
     "error": null
   }
 }
