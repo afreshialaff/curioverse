@@ -19,7 +19,7 @@
     "notes": "Pemilik minta tayang 20.00 WIB 2026-12-11 (chat). Caption tanpa keterangan AI dan tanpa pertanyaan penutup."
   },
   "post": {
-    "status": "queued",
+    "status": "skipped",
     "at": null,
     "media_id": null,
     "permalink": null,
