@@ -99,6 +99,20 @@ on:
     - cron: "55 13 16 12 *"   # cek ulang 20.55 WIB
     - cron: "25 13 17 12 *"   # cek 20.25 WIB Jalan Raya Pos
     - cron: "55 13 17 12 *"   # cek ulang 20.55 WIB
+    - cron: "25 13 19 12 *"   # cek 20.25 WIB Sultan Hasanuddin
+    - cron: "55 13 19 12 *"   # cek ulang 20.55 WIB
+    - cron: "25 13 21 12 *"   # cek 20.25 WIB Gunung Padang
+    - cron: "55 13 21 12 *"   # cek ulang 20.55 WIB
+    - cron: "25 13 22 12 *"   # cek 20.25 WIB Perang Gerilya
+    - cron: "55 13 22 12 *"   # cek ulang 20.55 WIB
+    - cron: "25 13 23 12 *"   # cek 20.25 WIB Edison vs Tesla
+    - cron: "55 13 23 12 *"   # cek ulang 20.55 WIB
+    - cron: "25 13 24 12 *"   # cek 20.25 WIB G30S
+    - cron: "55 13 24 12 *"   # cek ulang 20.55 WIB
+    - cron: "25 13 25 12 *"   # cek 20.25 WIB Sultan Agung
+    - cron: "55 13 25 12 *"   # cek ulang 20.55 WIB
+    - cron: "25 13 26 12 *"   # cek 20.25 WIB Smong
+    - cron: "55 13 26 12 *"   # cek ulang 20.55 WIB
   workflow_dispatch:
 permissions:
   contents: read
@@ -178,3 +192,10 @@ jobs:
           cek 2026-12-15 20:00 social/2026-12-15/1-vivid-rengasdengklok jadwal-rengasdengklok.yml
           cek 2026-12-16 20:00 social/2026-12-16/1-vivid-borobudur jadwal-borobudur.yml
           cek 2026-12-17 20:00 social/2026-12-17/1-vivid-jalan-raya-pos jadwal-jalan-raya-pos.yml
+          cek 2026-12-19 20:00 social/2026-12-19/1-vivid-sultan-hasanuddin jadwal-sultan-hasanuddin.yml
+          cek 2026-12-21 20:00 social/2026-12-21/1-vivid-gunung-padang jadwal-gunung-padang.yml
+          cek 2026-12-22 20:00 social/2026-12-22/1-vivid-perang-gerilya jadwal-perang-gerilya.yml
+          cek 2026-12-23 20:00 social/2026-12-23/1-vivid-edison-vs-tesla jadwal-edison-vs-tesla.yml
+          cek 2026-12-24 20:00 social/2026-12-24/1-vivid-g30s jadwal-g30s.yml
+          cek 2026-12-25 20:00 social/2026-12-25/1-vivid-sultan-agung jadwal-sultan-agung.yml
+          cek 2026-12-26 20:00 social/2026-12-26/1-vivid-smong jadwal-smong.yml
