@@ -1,0 +1,28 @@
+{
+  "date": "2027-01-02",
+  "story": null,
+  "type": "reel",
+  "made_by": "vivid",
+  "format": "short-9x16",
+  "title": "Jebakan untuk Pangeran Diponegoro",
+  "caption": "Diponegoro datang untuk berunding. Ia tidak pernah pulang.\n\nMagelang, Maret 1830. Jenderal De Kock mengajaknya berunding dengan jaminan keamanan. Perundingan buntu dan Diponegoro ditangkap, lalu hidup sebagai tawanan sampai wafat. Raden Saleh melukis peristiwa itu dengan sang pangeran berdiri tegak.\n\n#diponegoro #sejarahindonesia #perangjawa",
+  "media": [
+    {
+      "file": "reel.mp4"
+    }
+  ],
+  "cover": "cover.jpg",
+  "review": {
+    "status": "menunggu",
+    "by": "pemilik",
+    "approved_by_human": true,
+    "notes": "Jadwal ditentukan pemilik: 20.00 WIB 2027-01-02; ACC pemilik (chat 15 Des). Logo bintang generator Nexabot tetap ada (tidak dipotong), pemilik sudah diberi tahu. Lafal VO belum diverifikasi lewat transkrip."
+  },
+  "post": {
+    "status": "skipped",
+    "at": null,
+    "media_id": null,
+    "permalink": null,
+    "error": null
+  }
+}
