@@ -1,28 +1,28 @@
 {
- "date": "2026-12-16",
- "story": null,
- "type": "reel",
- "made_by": "ffmpeg",
- "format": "short-9x16",
- "title": "Pantangan Sang Pangeran di Bukit Borobudur",
- "caption": "Seorang pangeran melanggar satu pantangan, lalu sehari kemudian ia meninggal. Begitulah cerita dalam babad Jawa tentang sebuah bukit bernama Borobudur.\n\nBerabad-abad setelah ditinggalkan, sekitar dua ratus orang membuka kembali bukit itu. Nama Raffles dikenang, sedangkan nama para penggali hampir tak pernah disebut.\n\nKisah pangeran adalah cerita babad, belum tentu fakta sejarah.\n\n#Borobudur #SejarahIndonesia #BabadJawa",
- "media": [
-  {
-   "file": "reel.mp4"
+  "date": "2026-12-16",
+  "story": null,
+  "type": "reel",
+  "made_by": "ffmpeg",
+  "format": "short-9x16",
+  "title": "Pantangan Sang Pangeran di Bukit Borobudur",
+  "caption": "Seorang pangeran melanggar satu pantangan, lalu sehari kemudian ia meninggal. Begitulah cerita dalam babad Jawa tentang sebuah bukit bernama Borobudur.\n\nBerabad-abad setelah ditinggalkan, sekitar dua ratus orang membuka kembali bukit itu. Nama Raffles dikenang, sedangkan nama para penggali hampir tak pernah disebut.\n\nKisah pangeran adalah cerita babad, belum tentu fakta sejarah.\n\n#Borobudur #SejarahIndonesia #BabadJawa",
+  "media": [
+    {
+      "file": "reel.mp4"
+    }
+  ],
+  "cover": "cover.jpg",
+  "review": {
+    "status": "menunggu",
+    "by": "pemilik",
+    "approved_by_human": true,
+    "notes": "Pemilik minta produksi dan tayang 16 Des 2026 20.00 WIB di YouTube, Facebook, Instagram, Threads (chat 14 Des). QC otomatis 12/12; QC agen terpisah 84/100 sebelum perbaikan, tanpa cacat berat."
+  },
+  "post": {
+    "status": "skipped",
+    "at": null,
+    "media_id": null,
+    "permalink": null,
+    "error": null
   }
- ],
- "cover": "cover.jpg",
- "review": {
-  "status": "menunggu",
-  "by": "pemilik",
-  "approved_by_human": true,
-  "notes": "Pemilik minta produksi dan tayang 16 Des 2026 20.00 WIB di YouTube, Facebook, Instagram, Threads (chat 14 Des). QC otomatis 12/12; QC agen terpisah 84/100 sebelum perbaikan, tanpa cacat berat."
- },
- "post": {
-  "status": "queued",
-  "at": null,
-  "media_id": null,
-  "permalink": null,
-  "error": null
- }
 }
