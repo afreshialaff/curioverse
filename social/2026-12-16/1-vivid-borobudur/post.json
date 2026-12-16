@@ -19,10 +19,10 @@
     "notes": "Pemilik minta produksi dan tayang 16 Des 2026 20.00 WIB di YouTube, Facebook, Instagram, Threads (chat 14 Des). QC otomatis 12/12; QC agen terpisah 84/100 sebelum perbaikan, tanpa cacat berat. | disetujui otomatis 20.00 WIB sesuai jadwal pemilik. | disetujui otomatis 20.00 WIB sesuai jadwal pemilik."
   },
   "post": {
-    "status": "queued",
-    "at": null,
-    "media_id": null,
-    "permalink": null,
+    "status": "posted",
+    "at": "2026-12-16T21:36:41.349Z",
+    "media_id": "18124554982966332",
+    "permalink": "https://www.instagram.com/reel/DhBlSKGPJ6j/",
     "error": null
   }
 }
