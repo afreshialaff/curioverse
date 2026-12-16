@@ -105,3 +105,6 @@ Untuk setiap `social/<tgl>/*/post.json` dengan `review.status: "pending"` (yang 
 - Mandor (Titi World) tidak berpatroli pada hari Minggu.
 - Yang sudah terjadwal Sabtu tetap terbit Sabtu. Tidak ada yang disiapkan untuk Minggu.
 - Senin kembali normal, mulai dari jadwal Senin pagi.
+
+## Video TITIK PENASARAN (aturan pemilik 16 Des 2026)
+Untuk video rakitan TITIK PENASARAN yang juga tayang di akun Curioverse, ikuti `docs/IDENTITAS-VIDEO-TITIK-PENASARAN.md` dan `docs/ATURAN-RAKIT-EFEK-REFERENCE.md` di repo `afreshialaff/titi-world`: tiap video dirancang dari ceritanya (musik, style tulisan, efek, penyampaian berbeda), efek harus empatik, pop-up hanya informasi tambahan bersumber, dan tidak ada subtitle dobel.
