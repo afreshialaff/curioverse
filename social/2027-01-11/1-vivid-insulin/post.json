@@ -1,0 +1,28 @@
+{
+ "date": "2027-01-11",
+ "story": null,
+ "type": "reel",
+ "made_by": "vivid",
+ "format": "short-9x16",
+ "title": "Anak Ini Tinggal Menunggu Mati, Lalu Disuntik Insulin",
+ "caption": "Anak ini tinggal menunggu mati.\n\nToronto, Januari 1922. Leonard Thompson, 14 tahun, beratnya cuma 30 kilo. Suntikan insulin pertamanya gagal. Setelah dimurnikan James Collip, suntikan kedua menurunkan gula darahnya. Ia hidup 13 tahun lagi.\n\n#insulin #sejarahmedis #titikpenasaran",
+ "media": [
+  {
+   "file": "reel.mp4"
+  }
+ ],
+ "cover": "cover.jpg",
+ "review": {
+  "status": "menunggu",
+  "by": "pemilik",
+  "approved_by_human": true,
+  "notes": "Jadwal ditentukan pemilik: 20.00 WIB 2027-01-11; ACC pemilik (chat 16 Des). Logo bintang generator tetap ada (tidak dipotong), pemilik sudah diberi tahu. Sinkron subtitle dicek lewat data audio, belum didengar."
+ },
+ "post": {
+  "status": "skipped",
+  "at": null,
+  "media_id": null,
+  "permalink": null,
+  "error": null
+ }
+}

@@ -113,6 +113,18 @@ on:
     - cron: "55 13 25 12 *"   # cek ulang 20.55 WIB
     - cron: "25 13 26 12 *"   # cek 20.25 WIB Smong
     - cron: "55 13 26 12 *"   # cek ulang 20.55 WIB
+    - cron: "25 13 11 1 *"   # cek 20.25 WIB Insulin
+    - cron: "55 13 11 1 *"   # cek ulang 20.55 WIB
+    - cron: "25 13 12 1 *"   # cek 20.25 WIB DBD
+    - cron: "55 13 12 1 *"   # cek ulang 20.55 WIB
+    - cron: "25 13 13 1 *"   # cek 20.25 WIB Banjir Batavia
+    - cron: "55 13 13 1 *"   # cek ulang 20.55 WIB
+    - cron: "25 13 14 1 *"   # cek 20.25 WIB Lampor
+    - cron: "55 13 14 1 *"   # cek ulang 20.55 WIB
+    - cron: "25 13 15 1 *"   # cek 20.25 WIB Yos Sudarso
+    - cron: "55 13 15 1 *"   # cek ulang 20.55 WIB
+    - cron: "25 13 16 1 *"   # cek 20.25 WIB Columbia
+    - cron: "55 13 16 1 *"   # cek ulang 20.55 WIB
   workflow_dispatch:
 permissions:
   contents: read
@@ -204,3 +216,9 @@ jobs:
           cek 2026-12-31 20:00 social/2026-12-31/1-vivid-wabah-menari jadwal-wabah-menari.yml
           cek 2027-01-01 20:00 social/2027-01-01/1-vivid-adidas-vs-puma jadwal-adidas-vs-puma.yml
           cek 2027-01-02 20:00 social/2027-01-02/1-vivid-diponegoro jadwal-diponegoro.yml
+          cek 2027-01-11 20:00 social/2027-01-11/1-vivid-insulin jadwal-insulin.yml
+          cek 2027-01-12 20:00 social/2027-01-12/1-vivid-dbd jadwal-dbd.yml
+          cek 2027-01-13 20:00 social/2027-01-13/1-vivid-banjir-batavia jadwal-banjir-batavia.yml
+          cek 2027-01-14 20:00 social/2027-01-14/1-vivid-lampor jadwal-lampor.yml
+          cek 2027-01-15 20:00 social/2027-01-15/1-vivid-yos-sudarso jadwal-yos-sudarso.yml
+          cek 2027-01-16 20:00 social/2027-01-16/1-vivid-columbia jadwal-columbia.yml
