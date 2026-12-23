@@ -19,10 +19,10 @@
     "notes": "Jadwal ditentukan pemilik: 20.00 WIB 2026-12-23; pemilik minta dijadwalkan (chat 15 Des). Tanda kilau Gemini tetap ada (tidak dipotong). Lafal VO belum diverifikasi lewat transkrip. | disetujui otomatis 20.00 WIB sesuai jadwal pemilik."
   },
   "post": {
-    "status": "queued",
-    "at": null,
-    "media_id": null,
-    "permalink": null,
+    "status": "posted",
+    "at": "2026-12-23T19:29:03.577Z",
+    "media_id": "18512945497100839",
+    "permalink": "https://www.instagram.com/reel/DhTYPYXMVFC/",
     "error": null
   }
 }
