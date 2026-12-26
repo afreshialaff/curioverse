@@ -13,13 +13,13 @@
   ],
   "cover": "cover.jpg",
   "review": {
-    "status": "menunggu",
+    "status": "lolos",
     "by": "pemilik",
     "approved_by_human": true,
-    "notes": "Jadwal ditentukan pemilik: 20.00 WIB 2026-12-26; pemilik minta dijadwalkan (chat 15 Des). Tanda kilau Gemini tetap ada (tidak dipotong). Lafal VO belum diverifikasi lewat transkrip."
+    "notes": "Jadwal ditentukan pemilik: 20.00 WIB 2026-12-26; pemilik minta dijadwalkan (chat 15 Des). Tanda kilau Gemini tetap ada (tidak dipotong). Lafal VO belum diverifikasi lewat transkrip. | disetujui otomatis 20.00 WIB sesuai jadwal pemilik."
   },
   "post": {
-    "status": "skipped",
+    "status": "queued",
     "at": null,
     "media_id": null,
     "permalink": null,
