@@ -1,0 +1,28 @@
+{
+ "date": "2027-01-08",
+ "story": null,
+ "type": "reel",
+ "made_by": "vivid",
+ "format": "short-9x16",
+ "title": "Kenapa Kalender 1582 Hilang 10 Hari?",
+ "caption": "Tahun 1582, Kamis 4 Oktober langsung disusul Jumat 15 Oktober. Sepuluh tanggal di antaranya tidak pernah ada.\n\nPenyebabnya, kalender Julius kelebihan sekitar 11 menit setiap tahun, dan selisih itu menumpuk selama berabad-abad.\n\n#KalenderGregorian #FaktaSejarah #TitikPenasaran",
+ "media": [
+  {
+   "file": "reel.mp4"
+  }
+ ],
+ "cover": "cover.jpg",
+ "review": {
+  "status": "menunggu",
+  "by": "pemilik",
+  "approved_by_human": true,
+  "notes": "Jadwal dipasang atas perintah pemilik (chat 29 Des 2026): 20.00 WIB 2027-01-08. Logo bintang generator tetap ada (tidak dihapus). Volume disamakan ke sekitar -14,5 LUFS. Subtitle diselaraskan lewat data audio, belum didengar."
+ },
+ "post": {
+  "status": "skipped",
+  "at": null,
+  "media_id": null,
+  "permalink": null,
+  "error": null
+ }
+}

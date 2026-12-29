@@ -1,0 +1,28 @@
+{
+ "date": "2027-01-07",
+ "story": null,
+ "type": "reel",
+ "made_by": "vivid",
+ "format": "short-9x16",
+ "title": "Flu Spanyol 1918 di Hindia Belanda",
+ "caption": "Tahun 1918, flu Spanyol masuk ke Hindia Belanda lewat pelabuhan. Awalnya dikira kolera dan dianggap enteng.\n\nGelombang kedua jauh lebih mematikan. Korbannya diperkirakan antara 1,5 juta sampai sekitar 4,4 juta jiwa, tergantung cara menghitung.\n\n#FluSpanyol #SejarahIndonesia #TitikPenasaran",
+ "media": [
+  {
+   "file": "reel.mp4"
+  }
+ ],
+ "cover": "cover.jpg",
+ "review": {
+  "status": "menunggu",
+  "by": "pemilik",
+  "approved_by_human": true,
+  "notes": "Jadwal dipasang atas perintah pemilik (chat 29 Des 2026): 20.00 WIB 2027-01-07. Logo bintang generator tetap ada (tidak dihapus). Volume disamakan ke sekitar -14,5 LUFS. Subtitle diselaraskan lewat data audio, belum didengar."
+ },
+ "post": {
+  "status": "skipped",
+  "at": null,
+  "media_id": null,
+  "permalink": null,
+  "error": null
+ }
+}

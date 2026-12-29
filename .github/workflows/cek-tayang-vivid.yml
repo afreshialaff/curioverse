@@ -113,6 +113,18 @@ on:
     - cron: "55 13 25 12 *"   # cek ulang 20.55 WIB
     - cron: "25 13 26 12 *"   # cek 20.25 WIB Smong
     - cron: "55 13 26 12 *"   # cek ulang 20.55 WIB
+    - cron: "25 13 4 1 *"   # cek 20.25 WIB Yogyakarta Ibu Kota
+    - cron: "55 13 4 1 *"   # cek ulang 20.55 WIB
+    - cron: "25 13 5 1 *"   # cek 20.25 WIB Kebiasaan 66 Hari
+    - cron: "55 13 5 1 *"   # cek ulang 20.55 WIB
+    - cron: "25 13 6 1 *"   # cek 20.25 WIB Atlantis
+    - cron: "55 13 6 1 *"   # cek ulang 20.55 WIB
+    - cron: "25 13 7 1 *"   # cek 20.25 WIB Flu Spanyol di Hindia Belanda
+    - cron: "55 13 7 1 *"   # cek ulang 20.55 WIB
+    - cron: "25 13 8 1 *"   # cek 20.25 WIB Kalender 1582
+    - cron: "55 13 8 1 *"   # cek ulang 20.55 WIB
+    - cron: "25 13 9 1 *"   # cek 20.25 WIB Kutukan Tutankhamun
+    - cron: "55 13 9 1 *"   # cek ulang 20.55 WIB
     - cron: "25 13 11 1 *"   # cek 20.25 WIB Insulin
     - cron: "55 13 11 1 *"   # cek ulang 20.55 WIB
     - cron: "25 13 12 1 *"   # cek 20.25 WIB DBD
@@ -216,6 +228,12 @@ jobs:
           cek 2026-12-31 20:00 social/2026-12-31/1-vivid-wabah-menari jadwal-wabah-menari.yml
           cek 2027-01-01 20:00 social/2027-01-01/1-vivid-adidas-vs-puma jadwal-adidas-vs-puma.yml
           cek 2027-01-02 20:00 social/2027-01-02/1-vivid-diponegoro jadwal-diponegoro.yml
+          cek 2027-01-04 20:00 social/2027-01-04/1-vivid-yogyakarta-ibu-kota jadwal-yogyakarta-ibu-kota.yml
+          cek 2027-01-05 20:00 social/2027-01-05/1-vivid-kebiasaan-66-hari jadwal-kebiasaan-66-hari.yml
+          cek 2027-01-06 20:00 social/2027-01-06/1-vivid-atlantis jadwal-atlantis.yml
+          cek 2027-01-07 20:00 social/2027-01-07/1-vivid-flu-spanyol jadwal-flu-spanyol.yml
+          cek 2027-01-08 20:00 social/2027-01-08/1-vivid-kalender-1582 jadwal-kalender-1582.yml
+          cek 2027-01-09 20:00 social/2027-01-09/1-vivid-tutankhamun jadwal-tutankhamun.yml
           cek 2027-01-11 20:00 social/2027-01-11/1-vivid-insulin jadwal-insulin.yml
           cek 2027-01-12 20:00 social/2027-01-12/1-vivid-dbd jadwal-dbd.yml
           cek 2027-01-13 20:00 social/2027-01-13/1-vivid-banjir-batavia jadwal-banjir-batavia.yml
