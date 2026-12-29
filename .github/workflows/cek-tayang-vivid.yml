@@ -125,6 +125,8 @@ on:
     - cron: "55 13 8 1 *"   # cek ulang 20.55 WIB
     - cron: "25 13 9 1 *"   # cek 20.25 WIB Kutukan Tutankhamun
     - cron: "55 13 9 1 *"   # cek ulang 20.55 WIB
+    - cron: "25 13 10 1 *"   # cek 20.25 WIB Louis Braille
+    - cron: "55 13 10 1 *"   # cek ulang 20.55 WIB
     - cron: "25 13 11 1 *"   # cek 20.25 WIB Insulin
     - cron: "55 13 11 1 *"   # cek ulang 20.55 WIB
     - cron: "25 13 12 1 *"   # cek 20.25 WIB DBD
@@ -163,6 +165,7 @@ jobs:
               echo "jadwal belum jalan -> picu $JW"; gh workflow run "$JW"; return
             fi
             st=$(python3 -c "import json;print(json.load(open('$DIR/post.json')).get('post',{}).get('status'))")
+            grep -q '"tanpa_instagram": true' "$DIR/post.json" && st=posted
             echo "status Instagram: $st"
             if [ "$st" != "posted" ]; then
               aktif=$(gh run list --workflow instagram-post.yml --json status --jq '[.[]|select(.status!="completed")]|length')
@@ -234,6 +237,7 @@ jobs:
           cek 2027-01-07 20:00 social/2027-01-07/1-vivid-flu-spanyol jadwal-flu-spanyol.yml
           cek 2027-01-08 20:00 social/2027-01-08/1-vivid-kalender-1582 jadwal-kalender-1582.yml
           cek 2027-01-09 20:00 social/2027-01-09/1-vivid-tutankhamun jadwal-tutankhamun.yml
+          cek 2027-01-10 20:00 social/2027-01-10/1-vivid-louis-braille jadwal-louis-braille.yml
           cek 2027-01-11 20:00 social/2027-01-11/1-vivid-insulin jadwal-insulin.yml
           cek 2027-01-12 20:00 social/2027-01-12/1-vivid-dbd jadwal-dbd.yml
           cek 2027-01-13 20:00 social/2027-01-13/1-vivid-banjir-batavia jadwal-banjir-batavia.yml

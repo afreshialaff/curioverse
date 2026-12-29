@@ -1,0 +1,32 @@
+name: Posting YouTube
+# Repo publik = menit Actions gratis. Aktif setelah tiga secret YT_* diisi dan data/youtube-aktif.json = true.
+on:
+  workflow_dispatch:
+    inputs:
+      dir: { description: "Folder paket, mis. social/2027-01-10/1-vivid-louis-braille", required: true }
+permissions:
+  contents: write
+concurrency: { group: youtube-post, cancel-in-progress: false }
+jobs:
+  post:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+        with: { ref: main }
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - run: pip install -q google-api-python-client google-auth
+      - name: Upload
+        env:
+          DIR: ${{ github.event.inputs.dir }}
+          YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
+          YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+          YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
+        run: |
+          python scripts/youtube/upload.py "$DIR"
+          [ -f "$DIR/youtube_upload.json" ] || exit 0
+          git config user.name "curioverse-bot"; git config user.email "curioverse-bot@users.noreply.github.com"
+          git add "$DIR/youtube_upload.json"; git diff --cached --quiet && exit 0
+          git commit -qm "youtube: $DIR"
+          for i in 1 2 3 4; do git pull -q --rebase origin main && git push -q origin HEAD:main && exit 0; sleep 5; done; exit 1

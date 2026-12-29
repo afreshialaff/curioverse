@@ -46,3 +46,4 @@ jobs:
           gh workflow run instagram-post.yml -f date=2027-01-13
           gh workflow run threads-post.yml -f file="$DIR/threads.json"
           gh workflow run facebook-post.yml -f file="$DIR/facebook.json"
+          gh workflow run youtube-post.yml -f dir="$DIR"

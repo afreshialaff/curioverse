@@ -16,7 +16,7 @@
   "status": "menunggu",
   "by": "pemilik",
   "approved_by_human": true,
-  "notes": "Jadwal dipasang atas perintah pemilik (chat 29 Des 2026): 20.00 WIB 2027-01-09. Logo bintang generator tetap ada (tidak dihapus). Volume disamakan ke sekitar -14,5 LUFS. Subtitle diselaraskan lewat data audio, belum didengar."
+  "notes": "Jadwal dipasang atas perintah pemilik (chat 29 Des 2026): 20.00 WIB 2027-01-09. Logo bintang generator tetap ada (tidak dihapus). Volume disamakan ke sekitar -14,5 LUFS. Subtitle diselaraskan lewat data audio, belum didengar. | Desain baru dipasang atas perintah pemilik (chat 29 Des 2026); Instagram dimatikan untuk video ini (YouTube, Facebook, Threads saja)."
  },
  "post": {
   "status": "skipped",
@@ -24,5 +24,6 @@
   "media_id": null,
   "permalink": null,
   "error": null
- }
+ },
+ "tanpa_instagram": true
 }
