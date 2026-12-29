@@ -27,85 +27,81 @@ Tetapi pada banyak korban, cepat berubah menjadi
 radang paru-paru dan kulit membiru.
 
 8
-00:00:24,779 --> 00:00:26,933
-(lanjutan kalimat sebelumnya) Flu itu masuk lewat
+00:00:24,779 --> 00:00:28,113
+Flu itu masuk lewat pelabuhan Sumatra Utara pada
 
 9
-00:00:26,933 --> 00:00:29,340
-pelabuhan Sumatra Utara pada Juni 1918,
+00:00:28,113 --> 00:00:31,992
+Juni 1918, lalu dalam hitungan minggu sampai di
 
 10
-00:00:29,928 --> 00:00:32,681
-lalu dalam hitungan minggu sampai di Batavia dan
+00:00:31,992 --> 00:00:33,369
+Batavia dan Surabaya.
 
 11
-00:00:32,681 --> 00:00:33,369
-Surabaya.
-
-12
 00:00:34,429 --> 00:00:37,379
 Dinas kesehatan kolonial awalnya mengira itu kolera,
 
-13
+12
 00:00:37,953 --> 00:00:39,310
 lalu menganggapnya enteng.
 
-14
+13
 00:00:40,678 --> 00:00:42,237
 Gelombang pertama memang ringan.
 
-15
+14
 00:00:42,954 --> 00:00:46,005
 Tetapi Oktober sampai Desember, gelombang kedua
 
-16
+15
 00:00:46,005 --> 00:00:47,744
 datang jauh lebih mematikan.
 
+16
+00:00:48,750 --> 00:00:52,654
+Di Pasuruan, dua minggu pertama November mencatat
+
 17
-00:00:48,750 --> 00:00:51,220
-(lanjutan kalimat sebelumnya) Di Pasuruan,
+00:00:52,654 --> 00:00:54,480
+5.187 kematian.
 
 18
-00:00:51,220 --> 00:00:54,480
-dua minggu pertama November mencatat 5.187 kematian.
-
-19
 00:00:55,000 --> 00:00:57,959
 Setahun sebelumnya, di waktu yang sama,
 
-20
+19
 00:00:57,959 --> 00:00:59,710
 hanya 496.
 
-21
+20
 00:01:00,919 --> 00:01:03,871
 Satu dokter menangani sekitar 800 pasien,
 
-22
+21
 00:01:04,353 --> 00:01:06,501
 dengan obat hanya kina dan aspirin.
 
-23
+22
 00:01:07,901 --> 00:01:11,860
 Korbannya tak pernah pasti: antara 1,5 juta dan
 
-24
+23
 00:01:11,860 --> 00:01:13,872
 sekitar 4,4 juta jiwa.
 
-25
+24
 00:01:15,314 --> 00:01:19,167
 Komisi Influenza baru dibentuk 16 November 1918,
 
-26
+25
 00:01:19,463 --> 00:01:21,151
 saat gelombang kedua sudah berjalan.
 
-27
+26
 00:01:21,888 --> 00:01:26,031
 Aturan karantina kapal baru terbit 20 Oktober 1920,
 
-28
+27
 00:01:26,403 --> 00:01:27,640
 ketika flu sudah surut.

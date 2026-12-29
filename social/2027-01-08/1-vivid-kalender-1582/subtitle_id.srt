@@ -71,12 +71,12 @@ Inggris baru menyusul tahun 1752, dan selisihnya
 sudah sebelas hari, karena satu hari lagi menumpuk.
 
 19
-00:00:49,516 --> 00:00:52,866
-(lanjutan kalimat sebelumnya) Rabu 2 September 1752
+00:00:49,516 --> 00:00:54,206
+Rabu 2 September 1752 langsung disusul Kamis 14
 
 20
-00:00:52,866 --> 00:00:54,846
-langsung disusul Kamis 14 September.
+00:00:54,206 --> 00:00:54,846
+September.
 
 21
 00:00:55,094 --> 00:00:57,277
@@ -115,21 +115,17 @@ Di Spanyol, yang sudah memakai kalender baru,
 hari itu 3 Mei.
 
 30
-00:01:18,036 --> 00:01:19,588
-(lanjutan kalimat sebelumnya) Cervantes dikuburkan
+00:01:18,036 --> 00:01:20,045
+Cervantes dikuburkan 23 April.
 
 31
-00:01:19,588 --> 00:01:20,045
-23 April.
-
-32
 00:01:20,443 --> 00:01:23,350
 Karena itu dua penulis besar ini sering dikenang
 
-33
+32
 00:01:23,350 --> 00:01:25,992
 wafat di hari yang sama, padahal terpaut sekitar
 
-34
+33
 00:01:25,992 --> 00:01:26,713
 sepuluh hari.
