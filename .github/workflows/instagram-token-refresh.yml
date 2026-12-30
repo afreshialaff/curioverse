@@ -1,21 +1,41 @@
-name: Perpanjang token Instagram
-# Token Instagram (Instagram Login) berlaku 60 hari. Diperpanjang tiap tanggal 1 dan 15.
-# Butuh secret GH_SECRETS_PAT: fine-grained token GitHub untuk repo ini dengan izin "Secrets: Read and write".
+name: Perpanjang token Instagram dan Threads
+# Dua-duanya berlaku 60 hari dan hanya bisa diperpanjang selama belum kedaluwarsa. Jalan tiap Senin.
+# Butuh secret GH_SECRETS_PAT: fine-grained token GitHub khusus repo ini, izin "Secrets: Read and write".
 on:
   schedule:
-    - cron: "0 2 1,15 * *"
+    - cron: "10 2 * * 1"
   workflow_dispatch:
+permissions: { contents: read }
 jobs:
   refresh:
     runs-on: ubuntu-latest
+    timeout-minutes: 5
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - { nama: IG_ACCESS_TOKEN, url: "https://graph.instagram.com/refresh_access_token", grant: ig_refresh_token }
+          - { nama: THREADS_ACCESS_TOKEN, url: "https://graph.threads.net/refresh_access_token", grant: th_refresh_token }
     steps:
-      - name: Perpanjang dan simpan token
+      - name: Perpanjang ${{ matrix.nama }}
         env:
-          OLD: ${{ secrets.IG_ACCESS_TOKEN }}
+          OLD: ${{ secrets[matrix.nama] }}
           GH_TOKEN: ${{ secrets.GH_SECRETS_PAT }}
+          NAMA: ${{ matrix.nama }}
+          URL: ${{ matrix.url }}
+          GRANT: ${{ matrix.grant }}
         run: |
-          set -e
-          NEW=$(curl -sf "https://graph.instagram.com/refresh_access_token?grant_type=ig_refresh_token&access_token=$OLD" | python3 -c "import sys,json;print(json.load(sys.stdin)['access_token'])")
-          echo "::add-mask::$NEW"
-          gh secret set IG_ACCESS_TOKEN --repo "$GITHUB_REPOSITORY" --body "$NEW"
-          echo "Token diperpanjang."
+          [ -n "$GH_TOKEN" ] || { echo "::error::Secret GH_SECRETS_PAT belum diisi"; exit 1; }
+          python3 - <<'PY'
+          import json, os, subprocess, sys, urllib.parse, urllib.request
+          q = urllib.parse.urlencode({"grant_type": os.environ["GRANT"], "access_token": os.environ["OLD"]})
+          try:
+              j = json.load(urllib.request.urlopen(os.environ["URL"] + "?" + q, timeout=30))
+          except urllib.error.HTTPError as e:
+              k = json.loads(e.read() or b"{}").get("error", {}).get("code")
+              sys.exit(f"::error::{os.environ['NAMA']} gagal diperpanjang (HTTP {e.code}, kode {k}). Kalau kode 190, token harus dibuat ulang.")
+          print("::add-mask::" + j["access_token"], flush=True)
+          subprocess.run(["gh", "secret", "set", os.environ["NAMA"], "--repo", os.environ["GITHUB_REPOSITORY"]],
+                         input=j["access_token"], text=True, check=True)
+          print(f"{os.environ['NAMA']} diperpanjang, berlaku {j.get('expires_in', 0)//86400} hari lagi")
+          PY

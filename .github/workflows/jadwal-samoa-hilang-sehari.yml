@@ -3,10 +3,10 @@ name: Jadwal sekali jalan - Samoa Hilang Sehari 20.00 WIB
 # Cron GitHub bisa telat, jadi ada dua pemicu (19.25 dan 19.45 WIB); yang kedua berhenti kalau sudah dijalankan.
 on:
   schedule:
-    - cron: "25 12 30 12 *"   # 19.25 WIB
-    - cron: "45 12 30 12 *"   # 19.45 WIB
-    - cron: "15 13 30 12 *"   # cadangan 20.15 WIB
-    - cron: "0 14 30 12 *"    # cadangan 21.00 WIB
+    - cron: "17 0-15 30 12 *"   # tiap jam; run pertama yang pas menunggu sampai 20.00 WIB
+  push:
+    branches: [main]
+    paths: [".github/workflows/jadwal-samoa-hilang-sehari.yml"]
   workflow_dispatch:
 permissions:
   contents: write
@@ -15,7 +15,7 @@ concurrency: { group: jadwal-samoa-hilang-sehari, cancel-in-progress: false }
 jobs:
   jadwal:
     runs-on: ubuntu-latest
-    timeout-minutes: 60
+    timeout-minutes: 350
     env:
       GH_TOKEN: ${{ github.token }}
       DIR: social/2026-12-30/1-vivid-samoa-hilang-sehari
@@ -27,7 +27,7 @@ jobs:
           target=$(date -d "2026-12-30 20:00:00 +0700" +%s)
           now=$(date +%s)
           # Cron GitHub sering telat: kalau menyala setelah 22.00 (hari itu atau sesudahnya), langsung posting.
-          [ $((target-now)) -gt 3000 ] && { echo "terlalu awal (>50 menit sebelum 20.00 WIB 2026-12-30), berhenti"; exit 0; }
+          [ $((target-now)) -gt 19000 ] && { echo "terlalu awal (>5 jam sebelum 20.00 WIB 2026-12-30), berhenti"; exit 0; }
           [ "$now" -lt "$target" ] && { echo "tunggu $((target-now)) detik"; sleep $((target-now)); }
           git pull --rebase -q origin main
           test -f "$DIR/reel.mp4" || { echo "reel.mp4 belum ada di $DIR, batal"; exit 1; }

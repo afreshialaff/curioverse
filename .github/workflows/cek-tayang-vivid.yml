@@ -127,6 +127,14 @@ on:
     - cron: "55 13 9 1 *"   # cek ulang 20.55 WIB
     - cron: "25 13 10 1 *"   # cek 20.25 WIB Louis Braille
     - cron: "55 13 10 1 *"   # cek ulang 20.55 WIB
+    - cron: "25 13 3 1 *"   # cek 20.25 WIB Demam Tulip
+    - cron: "55 13 3 1 *"   # cek ulang 20.55 WIB
+    - cron: "25 13 17 1 *"   # cek 20.25 WIB Baju Murah dan Mesin Pintal
+    - cron: "55 13 17 1 *"   # cek ulang 20.55 WIB
+    - cron: "25 13 18 1 *"   # cek 20.25 WIB James Watt
+    - cron: "55 13 18 1 *"   # cek ulang 20.55 WIB
+    - cron: "25 13 19 1 *"   # cek 20.25 WIB Jam Kerja yang Direbut
+    - cron: "55 13 19 1 *"   # cek ulang 20.55 WIB
     - cron: "25 13 11 1 *"   # cek 20.25 WIB Insulin
     - cron: "55 13 11 1 *"   # cek ulang 20.55 WIB
     - cron: "25 13 12 1 *"   # cek 20.25 WIB DBD
@@ -238,6 +246,10 @@ jobs:
           cek 2027-01-08 20:00 social/2027-01-08/1-vivid-kalender-1582 jadwal-kalender-1582.yml
           cek 2027-01-09 20:00 social/2027-01-09/1-vivid-tutankhamun jadwal-tutankhamun.yml
           cek 2027-01-10 20:00 social/2027-01-10/1-vivid-louis-braille jadwal-louis-braille.yml
+          cek 2027-01-03 20:00 social/2027-01-03/1-vivid-demam-tulip jadwal-demam-tulip.yml
+          cek 2027-01-17 20:00 social/2027-01-17/1-vivid-baju-murah jadwal-baju-murah.yml
+          cek 2027-01-18 20:00 social/2027-01-18/1-vivid-james-watt jadwal-james-watt.yml
+          cek 2027-01-19 20:00 social/2027-01-19/1-vivid-jam-kerja jadwal-jam-kerja.yml
           cek 2027-01-11 20:00 social/2027-01-11/1-vivid-insulin jadwal-insulin.yml
           cek 2027-01-12 20:00 social/2027-01-12/1-vivid-dbd jadwal-dbd.yml
           cek 2027-01-13 20:00 social/2027-01-13/1-vivid-banjir-batavia jadwal-banjir-batavia.yml
