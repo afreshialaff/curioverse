@@ -19,10 +19,10 @@
     "notes": "Jadwal ditentukan pemilik: 20.00 WIB 2027-01-01; ACC pemilik (chat 15 Des). Logo bintang generator Nexabot tetap ada (tidak dipotong), pemilik sudah diberi tahu. Lafal VO belum diverifikasi lewat transkrip. | disetujui otomatis 20.00 WIB sesuai jadwal pemilik."
   },
   "post": {
-    "status": "queued",
-    "at": null,
-    "media_id": null,
-    "permalink": null,
+    "status": "posted",
+    "at": "2027-01-01T16:04:36.378Z",
+    "media_id": "18481943554186680",
+    "permalink": "https://www.instagram.com/reel/DhqMAkuyylY/",
     "error": null
   }
 }
