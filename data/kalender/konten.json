@@ -701,5 +701,23 @@
   "fb_url": null,
   "ig_jangkauan": null,
   "ig_jangkauan_per": null
+ },
+ {
+  "id": "2027-01-20-mona-lisa-dicuri",
+  "daerah": "",
+  "tanggal": "2027-01-20",
+  "jam": "20:00",
+  "topik": "Mona Lisa Dicuri",
+  "format": "Short 60 dtk",
+  "kategori": "Jangkauan",
+  "status": "terjadwal",
+  "sudut": "Mona Lisa Terkenal karena Pernah Dicuri",
+  "catatan": "Kolase 2.5D. YouTube, Instagram, Threads, Facebook.",
+  "yt_url": null,
+  "ig_url": null,
+  "threads_url": null,
+  "fb_url": null,
+  "ig_jangkauan": null,
+  "ig_jangkauan_per": null
  }
 ]

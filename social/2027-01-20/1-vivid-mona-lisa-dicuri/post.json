@@ -1,0 +1,28 @@
+{
+ "date": "2027-01-20",
+ "story": null,
+ "type": "reel",
+ "made_by": "vivid",
+ "format": "short-9x16",
+ "title": "Mona Lisa Terkenal karena Pernah Dicuri",
+ "caption": "Mona Lisa jadi lukisan paling terkenal di dunia karena pernah dicuri.\n\nTahun 1911, seorang tukang membawanya keluar dari Louvre. Lebih dari sehari tidak ada yang sadar. Lalu ribuan orang datang, cuma untuk melihat dinding kosongnya.\n\n#MonaLisa #SejarahSeni #TitikPenasaran",
+ "media": [
+  {
+   "file": "reel.mp4"
+  }
+ ],
+ "cover": "cover.jpg",
+ "review": {
+  "status": "menunggu",
+  "by": "pemilik",
+  "approved_by_human": true,
+  "notes": "Kolase 2.5D; naskah di-ACC pemilik 2 Jan 2027; tayang 2027-01-20 20.00 WIB."
+ },
+ "post": {
+  "status": "skipped",
+  "at": null,
+  "media_id": null,
+  "permalink": null,
+  "error": null
+ }
+}
